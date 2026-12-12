@@ -13,14 +13,14 @@ def get_required_env(var_name: str) -> str:
 
     return value
 
-client_id = get_required_env("DB_Client_Id")
-client_secret = get_required_env("DB_Client_Secret")
+client_id = get_required_env("DB_CLIENT_ID")
+client_secret = get_required_env("DB_CLIENT_SECRET")
 
 
 url = "https://apis.deutschebahn.com/db-api-marketplace/apis/open-boards/v1/departures"
 headers = {
-    "DB-Api-Key": get_required_env("DB_Client_Secret"),
-    "DB-Client-Id": get_required_env("DB_Client_Id"),
+    "DB-Api-Key": get_required_env("DB_CLIENT_SECRET"),
+    "DB-Client-Id": get_required_env("DB_CLIENT_ID"),
     "Content-Type": "application/json",
 }
 
