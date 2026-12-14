@@ -1,6 +1,27 @@
 {
   "administrations": [
     {
+      "administrationId": "8003S",
+      "operatorCode": "DB",
+      "operatorName": "DB Regio AG NRW",
+      "transportCompanies": [
+        {
+          "language": "deu",
+          "name": "DB Regio AG",
+          "phoneNumber": "+49 30 2970",
+          "shortName": "DB Regio AG",
+          "website": "https://www.bahn.de"
+        },
+        {
+          "language": "eng",
+          "name": "DB Regio AG",
+          "phoneNumber": "+49 30 2970",
+          "shortName": "DB Regio AG",
+          "website": "https://int.bahn.de/en"
+        }
+      ]
+    },
+    {
       "administrationId": "80",
       "operatorCode": "DB",
       "operatorName": "DB Fernverkehr AG",
@@ -22,25 +43,23 @@
       ]
     },
     {
-      "administrationId": "NX",
-      "operatorCode": "NX",
-      "operatorName": "National Express",
+      "administrationId": "3018",
+      "operatorCode": "EST",
+      "operatorName": "EUROSTAR",
       "transportCompanies": [
         {
-          "email": "kundendialograil@nationalexpress.de",
           "language": "deu",
-          "name": "National Express Rail GmbH",
-          "phoneNumber": "+49 221 13999444",
-          "shortName": "National Express Rail GmbH",
-          "website": "https://nationalexpress.de"
+          "name": "EUROSTAR",
+          "phoneNumber": "+44 3432 186 186",
+          "shortName": "EUROSTAR",
+          "website": "https://www.eurostar.com/"
         },
         {
-          "email": "kundendialograil@nationalexpress.de",
           "language": "eng",
-          "name": "National Express Rail GmbH",
-          "phoneNumber": "+49 221 13999444",
-          "shortName": "National Express Rail GmbH",
-          "website": "https://nationalexpress.de"
+          "name": "EUROSTAR",
+          "phoneNumber": "+44 3432 186 186",
+          "shortName": "EUROSTAR",
+          "website": "https://www.eurostar.com/be-en"
         }
       ]
     },
@@ -68,6 +87,48 @@
       ]
     },
     {
+      "administrationId": "800352",
+      "operatorCode": "DB",
+      "operatorName": "DB Regio AG NRW",
+      "transportCompanies": [
+        {
+          "language": "deu",
+          "name": "DB Regio AG",
+          "phoneNumber": "+49 30 2970",
+          "shortName": "DB Regio AG",
+          "website": "https://www.bahn.de"
+        },
+        {
+          "language": "eng",
+          "name": "DB Regio AG",
+          "phoneNumber": "+49 30 2970",
+          "shortName": "DB Regio AG",
+          "website": "https://int.bahn.de/en"
+        }
+      ]
+    },
+    {
+      "administrationId": "800338",
+      "operatorCode": "DB",
+      "operatorName": "DB Regio AG NRW",
+      "transportCompanies": [
+        {
+          "language": "deu",
+          "name": "DB Regio AG",
+          "phoneNumber": "+49 30 2970",
+          "shortName": "DB Regio AG",
+          "website": "https://www.bahn.de"
+        },
+        {
+          "language": "eng",
+          "name": "DB Regio AG",
+          "phoneNumber": "+49 30 2970",
+          "shortName": "DB Regio AG",
+          "website": "https://int.bahn.de/en"
+        }
+      ]
+    },
+    {
       "administrationId": "NXRB",
       "operatorCode": "NX",
       "operatorName": "National Express",
@@ -91,7 +152,7 @@
       ]
     },
     {
-      "administrationId": "B2",
+      "administrationId": "8003H5",
       "operatorCode": "DB",
       "operatorName": "DB Regio AG NRW",
       "transportCompanies": [
@@ -112,7 +173,28 @@
       ]
     },
     {
-      "administrationId": "800352",
+      "administrationId": "84",
+      "operatorCode": "NS",
+      "operatorName": "Nederlandse Spoorwegen",
+      "transportCompanies": [
+        {
+          "language": "deu",
+          "name": "NS Reizigers B.V.",
+          "phoneNumber": "+31 30 751 5155",
+          "shortName": "NS Reizigers B.V.",
+          "website": "https://www.ns.nl/"
+        },
+        {
+          "language": "eng",
+          "name": "NS Reizigers B.V.",
+          "phoneNumber": "+31 30 751 5155",
+          "shortName": "NS Reizigers B.V.",
+          "website": "https://www.ns.nl/en"
+        }
+      ]
+    },
+    {
+      "administrationId": "8003G1",
       "operatorCode": "DB",
       "operatorName": "DB Regio AG NRW",
       "transportCompanies": [
@@ -129,29 +211,6 @@
           "phoneNumber": "+49 30 2970",
           "shortName": "DB Regio AG",
           "website": "https://int.bahn.de/en"
-        }
-      ]
-    },
-    {
-      "administrationId": "TR",
-      "operatorCode": "TR",
-      "operatorName": "MittelrheinBahn (Trans Regio)",
-      "transportCompanies": [
-        {
-          "email": "service@trans-regio.de",
-          "language": "deu",
-          "name": "Trans Regio Deutsche Regionalbahn GmbH",
-          "phoneNumber": "+49 261 98887070",
-          "shortName": "Trans Regio Deutsche Regionalbahn GmbH",
-          "website": "https://www.mittelrheinbahn.de"
-        },
-        {
-          "email": "service@trans-regio.de",
-          "language": "eng",
-          "name": "Trans Regio Deutsche Regionalbahn GmbH",
-          "phoneNumber": "+49 261 98887070",
-          "shortName": "Trans Regio Deutsche Regionalbahn GmbH",
-          "website": "https://www.mittelrheinbahn.de"
         }
       ]
     }
@@ -160,177 +219,116 @@
     {
       "departureId": "8000207_D_1",
       "evaNumber": "8000207",
-      "futureDisruptions": true,
-      "journeyId": "20261211-5e3a0302-3c22-396f-9fa9-3dfff1febc39",
+      "journeyId": "20261212-e726ce91-30a0-3b05-be81-e4d07f772af6",
       "journeyInfo": {
         "destination": {
-          "evaNumber": "8000261"
+          "evaNumber": "8000085"
         },
-        "headerAdministrationId": "80",
-        "headerJourneyNumber": 619,
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 31629,
         "origin": {
-          "evaNumber": "8002553"
+          "evaNumber": "8003372"
         },
-        "scheduledStartTime": "2026-12-11T19:26:00+01:00",
+        "scheduledStartTime": "2026-12-12T19:11:00+01:00",
         "transportAtStart": {
-          "administrationId": "80",
-          "category": "ICE",
-          "categoryInternal": "ICE",
-          "journeyDescription": "ICE 619",
-          "journeyNumber": 619,
-          "operationalJourneyNumber": "619",
-          "type": "HIGH_SPEED_TRAIN"
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s6::31629|1911",
+          "dtid": "de:nrw:s6:",
+          "journeyDescription": "S6",
+          "journeyNumber": 31629,
+          "line": {
+            "name": "S6"
+          },
+          "operationalJourneyNumber": "31629",
+          "type": "CITY_TRAIN"
         },
         "type": "REGULAR"
       },
       "messages": [
-        2,
-        3,
-        4,
-        5,
-        6
+        13,
+        14
       ],
       "platform": {
-        "ifopt": "de:05315:11201:7:72",
-        "name": "2"
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
       },
       "platformSchedule": {
-        "ifopt": "de:05315:11201:7:72",
-        "name": "2"
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
       },
-      "time": "2026-12-12T00:29:00+01:00",
-      "timeSchedule": "2026-12-12T00:12:00+01:00",
+      "time": "2026-12-12T19:18:00+01:00",
+      "timeSchedule": "2026-12-12T19:17:00+01:00",
       "timeType": "PREVIEW",
       "transport": {
-        "administrationId": "80",
-        "category": "ICE",
-        "categoryInternal": "ICE",
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s6::31629|1911",
         "direction": {
           "stopPlaces": [
             {
-              "evaNumber": "8000261"
+              "evaNumber": "8000085"
             }
           ]
         },
-        "journeyDescription": "ICE 619",
-        "journeyNumber": 619,
-        "operationalJourneyNumber": "619",
-        "type": "HIGH_SPEED_TRAIN",
+        "dtid": "de:nrw:s6:",
+        "journeyDescription": "S6",
+        "journeyNumber": 31629,
+        "line": {
+          "name": "S6"
+        },
+        "operationalJourneyNumber": "31629",
+        "type": "CITY_TRAIN",
         "via": [
           {
             "displayPriority": 1,
-            "evaNumber": "8000105"
+            "evaNumber": "8003368"
           },
           {
             "displayPriority": 2,
-            "evaNumber": "8000244"
+            "evaNumber": "8000209"
           },
           {
             "displayPriority": 3,
-            "evaNumber": "8000096"
+            "evaNumber": "8001584"
           }
         ]
       },
       "vehicleSequenceAvailable": true
     },
     {
-      "departureId": "VAOE8RBBYE50",
-      "evaNumber": "8089322",
-      "journeyId": "20261212-def77490-60d6-3a21-affe-5ed030d0bf0a-12726a7d-97be-4c88-8d2f-699691ccf6d5",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "8000274"
-        },
-        "headerAdministrationId": "NX",
-        "headerJourneyNumber": 999100,
-        "origin": {
-          "evaNumber": "8089322"
-        },
-        "scheduledStartTime": "2026-12-12T00:30:00+01:00",
-        "transportAtStart": {
-          "administrationId": "NX",
-          "category": "Bus",
-          "categoryInternal": "Bsv",
-          "dfid": "999100",
-          "dtid": "de:nrw:re7:6",
-          "journeyDescription": "Bus SEV RE 7",
-          "journeyNumber": 999100,
-          "label": "Schienenersatzverkehr (SEV)",
-          "line": {
-            "name": "SEV RE 7"
-          },
-          "operationalJourneyNumber": "999100",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "EXTRA"
-      },
-      "platform": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "time": "2026-12-12T00:30:00+01:00",
-      "timeSchedule": "2026-12-12T00:30:00+01:00",
-      "timeType": "SCHEDULE",
-      "transport": {
-        "administrationId": "NX",
-        "category": "Bus",
-        "categoryInternal": "Bsv",
-        "dfid": "999100",
-        "direction": {},
-        "dtid": "de:nrw:re7:6",
-        "journeyDescription": "Bus SEV RE 7",
-        "journeyNumber": 999100,
-        "label": "Schienenersatzverkehr (SEV)",
-        "line": {
-          "name": "SEV RE 7"
-        },
-        "operationalJourneyNumber": "999100",
-        "replacementTransport": {
-          "realType": "BUS"
-        },
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "8001506"
-          }
-        ]
-      }
-    },
-    {
       "departureId": "8000207_D_1",
       "evaNumber": "8000207",
-      "journeyId": "20261211-f2319ea1-744f-3479-8e2e-8a1fd4b55f82",
+      "futureDisruptions": true,
+      "journeyId": "20261212-4357dc83-4fc3-389b-b6bf-1a1edca8e476",
       "journeyInfo": {
         "destination": {
-          "evaNumber": "8000080"
+          "evaNumber": "8000152"
         },
         "headerAdministrationId": "80",
-        "headerJourneyNumber": 22,
+        "headerJourneyNumber": 2041,
         "origin": {
-          "evaNumber": "8000105"
+          "evaNumber": "8000096"
         },
-        "scheduledStartTime": "2026-12-11T21:42:00+01:00",
+        "scheduledStartTime": "2026-12-12T15:36:00+01:00",
         "transportAtStart": {
           "administrationId": "80",
-          "category": "ICE",
-          "categoryInternal": "ICE",
-          "journeyDescription": "ICE 22",
-          "journeyNumber": 22,
-          "operationalJourneyNumber": "22",
-          "type": "HIGH_SPEED_TRAIN"
+          "category": "IC",
+          "categoryInternal": "IC",
+          "journeyDescription": "IC 2041",
+          "journeyNumber": 2041,
+          "operationalJourneyNumber": "2041",
+          "type": "INTERCITY_TRAIN"
         },
         "type": "REGULAR"
       },
       "messages": [
-        2,
-        7,
-        5,
-        8
+        15,
+        13,
+        16,
+        17
       ],
       "platform": {
         "ifopt": "de:05315:11201:7:74",
@@ -340,23 +338,89 @@
         "ifopt": "de:05315:11201:7:74",
         "name": "4 A-C"
       },
-      "time": "2026-12-12T00:32:00+01:00",
-      "timeSchedule": "2026-12-12T00:14:00+01:00",
+      "time": "2026-12-12T19:19:00+01:00",
+      "timeSchedule": "2026-12-12T19:11:00+01:00",
       "timeType": "PREVIEW",
       "transport": {
         "administrationId": "80",
-        "category": "ICE",
-        "categoryInternal": "ICE",
+        "category": "IC",
+        "categoryInternal": "IC",
         "direction": {
           "stopPlaces": [
             {
-              "evaNumber": "8000080"
+              "evaNumber": "8000152"
             }
           ]
         },
-        "journeyDescription": "ICE 22",
-        "journeyNumber": 22,
-        "operationalJourneyNumber": "22",
+        "journeyDescription": "IC 2041",
+        "journeyNumber": 2041,
+        "operationalJourneyNumber": "2041",
+        "type": "INTERCITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000087"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000266"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000080"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-57ccdd0b-eb8f-3d0b-afbd-56002ed23249",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000080"
+        },
+        "headerAdministrationId": "3018",
+        "headerJourneyNumber": 9459,
+        "origin": {
+          "evaNumber": "8700014"
+        },
+        "scheduledStartTime": "2026-12-12T15:47:00+01:00",
+        "transportAtStart": {
+          "administrationId": "3018",
+          "category": "EUR",
+          "categoryInternal": "THA",
+          "journeyDescription": "EUR 9459",
+          "journeyNumber": 9459,
+          "operationalJourneyNumber": "9459",
+          "type": "HIGH_SPEED_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        18,
+        19
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:75",
+        "name": "5 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:74",
+        "name": "4 A-C"
+      },
+      "time": "2026-12-12T19:19:00+01:00",
+      "timeSchedule": "2026-12-12T19:17:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "3018",
+        "category": "EUR",
+        "categoryInternal": "THA",
+        "direction": {},
+        "journeyDescription": "EUR 9459",
+        "journeyNumber": 9459,
+        "operationalJourneyNumber": "9459",
         "type": "HIGH_SPEED_TRAIN",
         "via": [
           {
@@ -372,802 +436,80 @@
             "evaNumber": "8000098"
           }
         ]
-      },
-      "vehicleSequenceAvailable": true
+      }
     },
     {
       "departureId": "8000207_D_1",
       "evaNumber": "8000207",
-      "journeyId": "20261211-e521f10c-6541-328d-9c96-5feba18c363c",
+      "journeyId": "20261212-59999905-6cb0-3fcc-9682-e02322b3a6b1",
       "journeyInfo": {
         "destination": {
-          "evaNumber": "8000001"
+          "evaNumber": "8000263"
+        },
+        "differingOrigin": {
+          "evaNumber": "8001506"
         },
         "headerAdministrationId": "NXRE",
-        "headerJourneyNumber": 26836,
+        "headerJourneyNumber": 17430,
         "origin": {
-          "evaNumber": "8000149"
+          "cancelled": true,
+          "evaNumber": "8000211"
         },
-        "scheduledStartTime": "2026-12-11T21:20:00+01:00",
+        "scheduledStartTime": "2026-12-12T18:35:00+01:00",
         "transportAtStart": {
           "administrationId": "NXRE",
           "category": "NX",
           "categoryInternal": "DRE",
-          "dfid": "26836",
-          "dtid": "de:nrw:re1:",
-          "journeyDescription": "RE1",
-          "journeyNumber": 26836,
-          "label": "RRX Rhein-Ruhr-Express",
+          "dfid": "17430",
+          "dtid": "de:nrw:re7:",
+          "journeyDescription": "RE7",
+          "journeyNumber": 17430,
+          "label": "Rhein-Münsterland-Express",
           "line": {
-            "name": "RE1"
+            "name": "RE7"
           },
-          "operationalJourneyNumber": "26836",
+          "operationalJourneyNumber": "17430",
           "type": "REGIONAL_TRAIN"
         },
         "type": "REGULAR"
       },
       "messages": [
-        9,
-        10,
-        11,
-        12,
-        13
+        20,
+        21,
+        22,
+        23
       ],
       "platform": {
-        "ifopt": "de:05315:11201:7:79",
-        "name": "9 D-G"
+        "ifopt": "de:05315:11201:7:72",
+        "name": "2 A-C"
       },
       "platformSchedule": {
-        "ifopt": "de:05315:11201:7:79",
-        "name": "9 D-G"
+        "ifopt": "de:05315:11201:7:72",
+        "name": "2 A-C"
       },
-      "time": "2026-12-12T00:36:00+01:00",
-      "timeSchedule": "2026-12-11T23:15:00+01:00",
+      "time": "2026-12-12T19:21:00+01:00",
+      "timeSchedule": "2026-12-12T19:21:00+01:00",
       "timeType": "PREVIEW",
       "transport": {
         "administrationId": "NXRE",
         "category": "NX",
         "categoryInternal": "DRE",
-        "dfid": "26836",
+        "dfid": "17430",
         "direction": {
           "stopPlaces": [
             {
-              "evaNumber": "8000001"
+              "evaNumber": "8000263"
             }
           ]
         },
-        "dtid": "de:nrw:re1:",
-        "journeyDescription": "RE1",
-        "journeyNumber": 26836,
-        "label": "RRX Rhein-Ruhr-Express",
+        "dtid": "de:nrw:re7:",
+        "journeyDescription": "RE7",
+        "journeyNumber": 17430,
+        "label": "Rhein-Münsterland-Express",
         "line": {
-          "name": "RE1"
+          "name": "RE7"
         },
-        "operationalJourneyNumber": "26836",
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "8000208"
-          },
-          {
-            "displayPriority": 2,
-            "evaNumber": "8000178"
-          },
-          {
-            "displayPriority": 3,
-            "evaNumber": "8000084"
-          }
-        ]
-      },
-      "vehicleSequenceAvailable": true
-    },
-    {
-      "departureId": "8000207_D_1",
-      "evaNumber": "8000207",
-      "journeyId": "20261212-e3b08e14-9755-3203-8b2e-0800e5d0b67f",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "8001085"
-        },
-        "headerAdministrationId": "NXRB",
-        "headerJourneyNumber": 17383,
-        "origin": {
-          "evaNumber": "8000207"
-        },
-        "scheduledStartTime": "2026-12-12T00:36:00+01:00",
-        "transportAtStart": {
-          "administrationId": "NXRB",
-          "category": "NX",
-          "categoryInternal": "DRB",
-          "dfid": "17383",
-          "dtid": "de:nrw:rb48:",
-          "journeyDescription": "RB48",
-          "journeyNumber": 17383,
-          "label": "Rhein-Wupper-Bahn",
-          "line": {
-            "name": "RB48"
-          },
-          "operationalJourneyNumber": "17383",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        10,
-        3,
-        11,
-        12
-      ],
-      "platform": {
-        "ifopt": "de:05315:11201:7:76",
-        "name": "6 D-G"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11201:7:76",
-        "name": "6 D-G"
-      },
-      "time": "2026-12-12T00:36:00+01:00",
-      "timeSchedule": "2026-12-12T00:36:00+01:00",
-      "timeType": "PREVIEW",
-      "transport": {
-        "administrationId": "NXRB",
-        "category": "NX",
-        "categoryInternal": "DRB",
-        "dfid": "17383",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "8001085"
-            }
-          ]
-        },
-        "dtid": "de:nrw:rb48:",
-        "journeyDescription": "RB48",
-        "journeyNumber": 17383,
-        "label": "Rhein-Wupper-Bahn",
-        "line": {
-          "name": "RB48"
-        },
-        "operationalJourneyNumber": "17383",
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 3,
-            "evaNumber": "8003363"
-          },
-          {
-            "displayPriority": 1,
-            "evaNumber": "8000044"
-          },
-          {
-            "displayPriority": 2,
-            "evaNumber": "8001082"
-          }
-        ]
-      },
-      "vehicleSequenceAvailable": true
-    },
-    {
-      "departureId": "8089322_D_1",
-      "evaNumber": "8089322",
-      "journeyId": "20261212-8af8c419-bf21-3561-8370-ff6c62b8e051",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "190942"
-        },
-        "headerAdministrationId": "B2",
-        "headerJourneyNumber": 11015,
-        "origin": {
-          "evaNumber": "324435"
-        },
-        "scheduledStartTime": "2026-12-12T00:12:00+01:00",
-        "transportAtStart": {
-          "administrationId": "B2",
-          "category": "Bus",
-          "categoryInternal": "Bsv",
-          "journeyDescription": "Bus S11",
-          "journeyNumber": 11015,
-          "line": {
-            "name": "S11"
-          },
-          "operationalJourneyNumber": "8211015",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        11
-      ],
-      "platform": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "time": "2026-12-12T00:43:00+01:00",
-      "timeSchedule": "2026-12-12T00:43:00+01:00",
-      "timeType": "PREVIEW",
-      "transport": {
-        "administrationId": "B2",
-        "category": "Bus",
-        "categoryInternal": "Bsv",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "190942"
-            }
-          ]
-        },
-        "journeyDescription": "Bus S11",
-        "journeyNumber": 11015,
-        "line": {
-          "name": "S11"
-        },
-        "operationalJourneyNumber": "8211015",
-        "replacementTransport": {
-          "realType": "BUS"
-        },
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "993013"
-          },
-          {
-            "displayPriority": 2,
-            "evaNumber": "393002"
-          },
-          {
-            "displayPriority": 3,
-            "evaNumber": "249141"
-          }
-        ]
-      }
-    },
-    {
-      "departureId": "8089322_D_1",
-      "evaNumber": "8089322",
-      "journeyId": "20261212-e7656df7-abd7-3b49-8aad-0b31537d38ae",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "391544"
-        },
-        "headerAdministrationId": "B2",
-        "headerJourneyNumber": 19065,
-        "origin": {
-          "evaNumber": "8089322"
-        },
-        "scheduledStartTime": "2026-12-12T00:43:00+01:00",
-        "transportAtStart": {
-          "administrationId": "B2",
-          "category": "Bus",
-          "categoryInternal": "Bsv",
-          "journeyDescription": "Bus S19",
-          "journeyNumber": 19065,
-          "line": {
-            "name": "S19"
-          },
-          "operationalJourneyNumber": "3019065",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        11
-      ],
-      "platform": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "time": "2026-12-12T00:43:00+01:00",
-      "timeSchedule": "2026-12-12T00:43:00+01:00",
-      "timeType": "SCHEDULE",
-      "transport": {
-        "administrationId": "B2",
-        "category": "Bus",
-        "categoryInternal": "Bsv",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "391544"
-            }
-          ]
-        },
-        "journeyDescription": "Bus S19",
-        "journeyNumber": 19065,
-        "line": {
-          "name": "S19"
-        },
-        "operationalJourneyNumber": "3019065",
-        "replacementTransport": {
-          "realType": "BUS"
-        },
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "702446"
-          },
-          {
-            "displayPriority": 2,
-            "evaNumber": "306224"
-          },
-          {
-            "displayPriority": 3,
-            "evaNumber": "809752"
-          }
-        ]
-      }
-    },
-    {
-      "departureId": "8089322_D_1",
-      "evaNumber": "8089322",
-      "journeyId": "20261212-a5db9d44-73fe-331b-910e-fe7ace0d3de4",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "8003330"
-        },
-        "headerAdministrationId": "NX",
-        "headerJourneyNumber": 6350,
-        "origin": {
-          "evaNumber": "8089322"
-        },
-        "scheduledStartTime": "2026-12-12T00:45:00+01:00",
-        "transportAtStart": {
-          "administrationId": "NX",
-          "category": "Bus",
-          "categoryInternal": "Bsv",
-          "dtid": "de:nrw:re6:4",
-          "journeyDescription": "Bus RE6",
-          "journeyNumber": 6350,
-          "label": "Schienenersatzverkehr (SEV)",
-          "line": {
-            "name": "RE6"
-          },
-          "operationalJourneyNumber": "6350",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        10,
-        7,
-        11
-      ],
-      "platform": {},
-      "platformSchedule": {},
-      "time": "2026-12-12T00:45:00+01:00",
-      "timeSchedule": "2026-12-12T00:45:00+01:00",
-      "timeType": "SCHEDULE",
-      "transport": {
-        "administrationId": "NX",
-        "category": "Bus",
-        "categoryInternal": "Bsv",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "8003330"
-            }
-          ]
-        },
-        "dtid": "de:nrw:re6:4",
-        "journeyDescription": "Bus RE6",
-        "journeyNumber": 6350,
-        "label": "Schienenersatzverkehr (SEV)",
-        "line": {
-          "name": "RE6"
-        },
-        "operationalJourneyNumber": "6350",
-        "replacementTransport": {
-          "realType": "BUS"
-        },
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "8003368"
-          }
-        ]
-      }
-    },
-    {
-      "departureId": "8000207_D_1",
-      "evaNumber": "8000207",
-      "journeyId": "20261212-9a0718ed-e935-323d-ae43-06000aef0f30",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "8003158"
-        },
-        "headerAdministrationId": "800352",
-        "headerJourneyNumber": 10455,
-        "origin": {
-          "evaNumber": "8003368"
-        },
-        "scheduledStartTime": "2026-12-12T00:40:00+01:00",
-        "transportAtStart": {
-          "administrationId": "800352",
-          "category": "RB",
-          "categoryInternal": "NRB",
-          "dfid": "de:nrw:rb24::10455|0040",
-          "dtid": "de:nrw:rb24:",
-          "journeyDescription": "RB24",
-          "journeyNumber": 10455,
-          "label": "Eifel-Bahn",
-          "line": {
-            "name": "RB24"
-          },
-          "operationalJourneyNumber": "10455",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        4,
-        7,
-        12
-      ],
-      "platform": {
-        "ifopt": "de:05315:11201:7:79",
-        "name": "9 D-G"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11201:7:79",
-        "name": "9 D-G"
-      },
-      "time": "2026-12-12T00:46:00+01:00",
-      "timeSchedule": "2026-12-12T00:46:00+01:00",
-      "timeType": "PREVIEW",
-      "transport": {
-        "administrationId": "800352",
-        "category": "RB",
-        "categoryInternal": "NRB",
-        "dfid": "de:nrw:rb24::10455|0040",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "8003158"
-            }
-          ]
-        },
-        "dtid": "de:nrw:rb24:",
-        "journeyDescription": "RB24",
-        "journeyNumber": 10455,
-        "label": "Eifel-Bahn",
-        "line": {
-          "name": "RB24"
-        },
-        "operationalJourneyNumber": "10455",
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 2,
-            "evaNumber": "8003363"
-          },
-          {
-            "displayPriority": 3,
-            "evaNumber": "8003361"
-          },
-          {
-            "displayPriority": 1,
-            "evaNumber": "8000100"
-          }
-        ]
-      },
-      "vehicleSequenceAvailable": true
-    },
-    {
-      "departureId": "8089322_D_1",
-      "evaNumber": "8089322",
-      "journeyId": "20261211-3629e703-8215-3224-be9e-caed060d1246",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "324436"
-        },
-        "headerAdministrationId": "B2",
-        "headerJourneyNumber": 11012,
-        "origin": {
-          "evaNumber": "190942"
-        },
-        "scheduledStartTime": "2026-12-11T23:42:00+01:00",
-        "transportAtStart": {
-          "administrationId": "B2",
-          "category": "Bus",
-          "categoryInternal": "Bsv",
-          "journeyDescription": "Bus S11",
-          "journeyNumber": 11012,
-          "line": {
-            "name": "S11"
-          },
-          "operationalJourneyNumber": "8211012",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        11
-      ],
-      "platform": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "time": "2026-12-12T00:46:00+01:00",
-      "timeSchedule": "2026-12-12T00:46:00+01:00",
-      "timeType": "PREVIEW",
-      "transport": {
-        "administrationId": "B2",
-        "category": "Bus",
-        "categoryInternal": "Bsv",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "324436"
-            }
-          ]
-        },
-        "journeyDescription": "Bus S11",
-        "journeyNumber": 11012,
-        "line": {
-          "name": "S11"
-        },
-        "operationalJourneyNumber": "8211012",
-        "replacementTransport": {
-          "realType": "BUS"
-        },
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "702446"
-          },
-          {
-            "displayPriority": 2,
-            "evaNumber": "324452"
-          },
-          {
-            "displayPriority": 3,
-            "evaNumber": "324446"
-          }
-        ]
-      }
-    },
-    {
-      "departureId": "8089322_D_1",
-      "evaNumber": "8089322",
-      "journeyId": "20261212-c6d8e173-ecf9-3796-86b4-b54622a1e60f",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "383056"
-        },
-        "headerAdministrationId": "B2",
-        "headerJourneyNumber": 19024,
-        "origin": {
-          "evaNumber": "8089322"
-        },
-        "scheduledStartTime": "2026-12-12T00:47:00+01:00",
-        "transportAtStart": {
-          "administrationId": "B2",
-          "category": "Bus",
-          "categoryInternal": "Bsv",
-          "journeyDescription": "Bus S19",
-          "journeyNumber": 19024,
-          "line": {
-            "name": "S19"
-          },
-          "operationalJourneyNumber": "3019024",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        11
-      ],
-      "platform": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11212:2:45",
-        "name": "F"
-      },
-      "time": "2026-12-12T00:47:00+01:00",
-      "timeSchedule": "2026-12-12T00:47:00+01:00",
-      "timeType": "SCHEDULE",
-      "transport": {
-        "administrationId": "B2",
-        "category": "Bus",
-        "categoryInternal": "Bsv",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "383056"
-            }
-          ]
-        },
-        "journeyDescription": "Bus S19",
-        "journeyNumber": 19024,
-        "line": {
-          "name": "S19"
-        },
-        "operationalJourneyNumber": "3019024",
-        "replacementTransport": {
-          "realType": "BUS"
-        },
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "993013"
-          }
-        ]
-      }
-    },
-    {
-      "departureId": "8000207_D_1",
-      "evaNumber": "8000207",
-      "journeyId": "20261211-871369dd-6bf2-3bdc-8904-0edabe158843",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "8000149"
-        },
-        "headerAdministrationId": "NXRE",
-        "headerJourneyNumber": 26843,
-        "origin": {
-          "evaNumber": "8000001"
-        },
-        "scheduledStartTime": "2026-12-11T23:51:00+01:00",
-        "transportAtStart": {
-          "administrationId": "NXRE",
-          "category": "NX",
-          "categoryInternal": "DRE",
-          "dfid": "26843",
-          "dtid": "de:nrw:re1:",
-          "journeyDescription": "RE1",
-          "journeyNumber": 26843,
-          "label": "RRX Rhein-Ruhr-Express",
-          "line": {
-            "name": "RE1"
-          },
-          "operationalJourneyNumber": "26843",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        1,
-        9,
-        10,
-        11,
-        12
-      ],
-      "platform": {
-        "ifopt": "de:05315:11201:7:74",
-        "name": "4 A-C"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11201:7:74",
-        "name": "4 A-C"
-      },
-      "time": "2026-12-12T00:49:00+01:00",
-      "timeSchedule": "2026-12-12T00:49:00+01:00",
-      "timeType": "PREVIEW",
-      "transport": {
-        "administrationId": "NXRE",
-        "category": "NX",
-        "categoryInternal": "DRE",
-        "dfid": "26843",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "8000149"
-            }
-          ]
-        },
-        "dtid": "de:nrw:re1:",
-        "journeyDescription": "RE1",
-        "journeyNumber": 26843,
-        "label": "RRX Rhein-Ruhr-Express",
-        "line": {
-          "name": "RE1"
-        },
-        "operationalJourneyNumber": "26843",
-        "type": "REGIONAL_TRAIN",
-        "via": [
-          {
-            "displayPriority": 1,
-            "evaNumber": "8003368"
-          },
-          {
-            "displayPriority": 2,
-            "evaNumber": "8000085"
-          },
-          {
-            "displayPriority": 3,
-            "evaNumber": "8000086"
-          }
-        ]
-      },
-      "vehicleSequenceAvailable": true
-    },
-    {
-      "departureId": "8000207_D_1",
-      "evaNumber": "8000207",
-      "journeyId": "20261212-4c3c8f1a-caba-370f-87c7-0ad29c4fdc13",
-      "journeyInfo": {
-        "destination": {
-          "evaNumber": "8006719"
-        },
-        "headerAdministrationId": "NXRB",
-        "headerJourneyNumber": 17384,
-        "origin": {
-          "evaNumber": "8000207"
-        },
-        "scheduledStartTime": "2026-12-12T00:52:00+01:00",
-        "transportAtStart": {
-          "administrationId": "NXRB",
-          "category": "NX",
-          "categoryInternal": "DRB",
-          "dfid": "17384",
-          "dtid": "de:nrw:rb48:",
-          "journeyDescription": "RB48",
-          "journeyNumber": 17384,
-          "label": "Rhein-Wupper-Bahn",
-          "line": {
-            "name": "RB48"
-          },
-          "operationalJourneyNumber": "17384",
-          "type": "REGIONAL_TRAIN"
-        },
-        "type": "REGULAR"
-      },
-      "messages": [
-        10,
-        3,
-        11,
-        12,
-        14
-      ],
-      "platform": {
-        "ifopt": "de:05315:11201:7:71",
-        "name": "1 A-C"
-      },
-      "platformSchedule": {
-        "ifopt": "de:05315:11201:7:71",
-        "name": "1 A-C"
-      },
-      "time": "2026-12-12T00:52:00+01:00",
-      "timeSchedule": "2026-12-12T00:52:00+01:00",
-      "timeType": "PREVIEW",
-      "transport": {
-        "administrationId": "NXRB",
-        "category": "NX",
-        "categoryInternal": "DRB",
-        "dfid": "17384",
-        "direction": {
-          "stopPlaces": [
-            {
-              "evaNumber": "8006719"
-            }
-          ]
-        },
-        "dtid": "de:nrw:rb48:",
-        "journeyDescription": "RB48",
-        "journeyNumber": 17384,
-        "label": "Rhein-Wupper-Bahn",
-        "line": {
-          "name": "RB48"
-        },
-        "operationalJourneyNumber": "17384",
+        "operationalJourneyNumber": "17430",
         "type": "REGIONAL_TRAIN",
         "via": [
           {
@@ -1189,41 +531,39 @@
     {
       "departureId": "8000207_D_1",
       "evaNumber": "8000207",
-      "journeyId": "20261211-e24956c1-fd75-310f-ac9d-a98246d0498f",
+      "journeyId": "20261212-2ff6cc55-afd6-360e-9c94-b11726f91102",
       "journeyInfo": {
         "destination": {
           "evaNumber": "8000001"
         },
         "headerAdministrationId": "NXRE",
-        "headerJourneyNumber": 26838,
+        "headerJourneyNumber": 26828,
         "origin": {
           "evaNumber": "8000149"
         },
-        "scheduledStartTime": "2026-12-11T22:18:00+01:00",
+        "scheduledStartTime": "2026-12-12T17:20:00+01:00",
         "transportAtStart": {
           "administrationId": "NXRE",
           "category": "NX",
           "categoryInternal": "DRE",
-          "dfid": "26838",
+          "dfid": "26828",
           "dtid": "de:nrw:re1:",
           "journeyDescription": "RE1",
-          "journeyNumber": 26838,
+          "journeyNumber": 26828,
           "label": "RRX Rhein-Ruhr-Express",
           "line": {
             "name": "RE1"
           },
-          "operationalJourneyNumber": "26838",
+          "operationalJourneyNumber": "26828",
           "type": "REGIONAL_TRAIN"
         },
         "type": "REGULAR"
       },
       "messages": [
-        1,
-        9,
-        10,
-        11,
-        12,
-        15
+        20,
+        21,
+        22,
+        23
       ],
       "platform": {
         "ifopt": "de:05315:11201:7:79",
@@ -1233,14 +573,14 @@
         "ifopt": "de:05315:11201:7:79",
         "name": "9 D-G"
       },
-      "time": "2026-12-12T00:54:00+01:00",
-      "timeSchedule": "2026-12-12T00:15:00+01:00",
+      "time": "2026-12-12T19:21:00+01:00",
+      "timeSchedule": "2026-12-12T19:15:00+01:00",
       "timeType": "PREVIEW",
       "transport": {
         "administrationId": "NXRE",
         "category": "NX",
         "categoryInternal": "DRE",
-        "dfid": "26838",
+        "dfid": "26828",
         "direction": {
           "stopPlaces": [
             {
@@ -1250,12 +590,12 @@
         },
         "dtid": "de:nrw:re1:",
         "journeyDescription": "RE1",
-        "journeyNumber": 26838,
+        "journeyNumber": 26828,
         "label": "RRX Rhein-Ruhr-Express",
         "line": {
           "name": "RE1"
         },
-        "operationalJourneyNumber": "26838",
+        "operationalJourneyNumber": "26828",
         "type": "REGIONAL_TRAIN",
         "via": [
           {
@@ -1271,40 +611,1539 @@
             "evaNumber": "8000084"
           }
         ]
-      }
+      },
+      "vehicleSequenceAvailable": true
     },
     {
       "departureId": "8000207_D_1",
       "evaNumber": "8000207",
-      "journeyId": "20261212-f29adcbb-08d0-35c7-8daa-1cf0dc756bf2",
+      "journeyId": "20261212-8185d4c5-be7c-3d1b-a02d-d8840d28f32d",
       "journeyInfo": {
         "destination": {
-          "evaNumber": "8000206"
+          "evaNumber": "8000123"
         },
-        "headerAdministrationId": "TR",
-        "headerJourneyNumber": 25401,
+        "headerAdministrationId": "800352",
+        "headerJourneyNumber": 10041,
         "origin": {
-          "evaNumber": "8003330"
+          "evaNumber": "8003368"
         },
-        "scheduledStartTime": "2026-12-12T00:38:00+01:00",
+        "scheduledStartTime": "2026-12-12T19:15:00+01:00",
         "transportAtStart": {
-          "administrationId": "TR",
-          "category": "TR",
-          "categoryInternal": "DRB",
-          "dfid": "25401/2026-12-12",
-          "dtid": "26",
-          "journeyDescription": "RB26",
-          "journeyNumber": 25401,
+          "administrationId": "800352",
+          "category": "RE",
+          "categoryInternal": "NRE",
+          "dfid": "de:nrw:re22::10041|1915",
+          "dtid": "de:nrw:re22:",
+          "journeyDescription": "RE22",
+          "journeyNumber": 10041,
+          "label": "Eifel-Express",
           "line": {
-            "name": "RB26"
+            "name": "RE22"
           },
-          "operationalJourneyNumber": "25401",
+          "operationalJourneyNumber": "10041",
           "type": "REGIONAL_TRAIN"
         },
         "type": "REGULAR"
       },
       "messages": [
-        3
+        14,
+        24,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 D-G"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 D-G"
+      },
+      "time": "2026-12-12T19:21:00+01:00",
+      "timeSchedule": "2026-12-12T19:21:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800352",
+        "category": "RE",
+        "categoryInternal": "NRE",
+        "dfid": "de:nrw:re22::10041|1915",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000123"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re22:",
+        "journeyDescription": "RE22",
+        "journeyNumber": 10041,
+        "label": "Eifel-Express",
+        "line": {
+          "name": "RE22"
+        },
+        "operationalJourneyNumber": "10041",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 2,
+            "evaNumber": "8003363"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003361"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000100"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-c7441284-3c50-348f-8aa1-f490337f3638",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000046"
+        },
+        "headerAdministrationId": "800338",
+        "headerJourneyNumber": 10929,
+        "origin": {
+          "evaNumber": "8000001"
+        },
+        "scheduledStartTime": "2026-12-12T18:18:00+01:00",
+        "transportAtStart": {
+          "administrationId": "800338",
+          "category": "RE",
+          "categoryInternal": "NRE",
+          "dfid": "de:nrw:re9::10929|1818",
+          "dtid": "de:nrw:re9:",
+          "journeyDescription": "RE9",
+          "journeyNumber": 10929,
+          "label": "Rhein-Sieg-Express",
+          "line": {
+            "name": "RE9"
+          },
+          "operationalJourneyNumber": "10929",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        6,
+        21,
+        13,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:73",
+        "name": "3 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:73",
+        "name": "3 A-C"
+      },
+      "time": "2026-12-12T19:22:00+01:00",
+      "timeSchedule": "2026-12-12T19:22:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800338",
+        "category": "RE",
+        "categoryInternal": "NRE",
+        "dfid": "de:nrw:re9::10929|1818",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000046"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re9:",
+        "journeyDescription": "RE9",
+        "journeyNumber": 10929,
+        "label": "Rhein-Sieg-Express",
+        "line": {
+          "name": "RE9"
+        },
+        "operationalJourneyNumber": "10929",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000135"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8005556"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-92fad3cc-bb1a-3cac-8e8e-91db798411ab",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000084"
+        },
+        "differingOrigin": {
+          "evaNumber": "8002753"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 32025,
+        "origin": {
+          "cancelled": true,
+          "evaNumber": "8001006"
+        },
+        "scheduledStartTime": "2026-12-12T18:37:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s19::32025|1837",
+          "dtid": "de:nrw:s19:",
+          "journeyDescription": "S19",
+          "journeyNumber": 32025,
+          "line": {
+            "name": "S19"
+          },
+          "operationalJourneyNumber": "32025",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        1,
+        2,
+        14,
+        24,
+        25
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:24:00+01:00",
+      "timeSchedule": "2026-12-12T19:20:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s19::32025|1837",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000084"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s19:",
+        "journeyDescription": "S19",
+        "journeyNumber": 32025,
+        "line": {
+          "name": "S19"
+        },
+        "operationalJourneyNumber": "32025",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003392"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000208"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000178"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-a99841dc-2483-3475-a3ce-19151e976819",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000208"
+        },
+        "differingOrigin": {
+          "evaNumber": "8000135"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 33293,
+        "origin": {
+          "cancelled": true,
+          "evaNumber": "8002753"
+        },
+        "scheduledStartTime": "2026-12-12T18:33:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s12::33293|1833",
+          "dtid": "de:nrw:s12:",
+          "journeyDescription": "S12",
+          "journeyNumber": 33293,
+          "line": {
+            "name": "S12"
+          },
+          "operationalJourneyNumber": "33293",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        1,
+        13,
+        14,
+        25
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:24:00+01:00",
+      "timeSchedule": "2026-12-12T19:10:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s12::33293|1833",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000208"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s12:",
+        "journeyDescription": "S12",
+        "journeyNumber": 33293,
+        "line": {
+          "name": "S12"
+        },
+        "operationalJourneyNumber": "33293",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003392"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-7fd142f1-b4d2-3c04-bc75-fea9016001a2",
+      "journeyInfo": {
+        "destination": {
+          "cancelled": true,
+          "evaNumber": "8003782"
+        },
+        "differingDestination": {
+          "evaNumber": "8003297"
+        },
+        "headerAdministrationId": "800352",
+        "headerJourneyNumber": 10574,
+        "origin": {
+          "evaNumber": "8003392"
+        },
+        "scheduledStartTime": "2026-12-12T19:21:00+01:00",
+        "transportAtStart": {
+          "administrationId": "800352",
+          "category": "RB",
+          "categoryInternal": "NRB",
+          "dfid": "de:nrw:rb25::10574|1921",
+          "dtid": "de:nrw:rb25:",
+          "journeyDescription": "RB25",
+          "journeyNumber": 10574,
+          "label": "Oberbergische Bahn",
+          "line": {
+            "name": "RB25"
+          },
+          "operationalJourneyNumber": "10574",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        3,
+        4,
+        5,
+        14,
+        24,
+        23,
+        26
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:24:00+01:00",
+      "timeSchedule": "2026-12-12T19:24:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800352",
+        "category": "RB",
+        "categoryInternal": "NRB",
+        "dfid": "de:nrw:rb25::10574|1921",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003782"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb25:",
+        "journeyDescription": "RB25",
+        "journeyNumber": 10574,
+        "label": "Oberbergische Bahn",
+        "line": {
+          "name": "RB25"
+        },
+        "operationalJourneyNumber": "10574",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8003320"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003358"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 15,
+            "evaNumber": "8002535"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 16,
+            "evaNumber": "8001213"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "cancelled": true,
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-96bb3d6e-b952-3d25-8416-e245f7efeead",
+      "journeyInfo": {
+        "destination": {
+          "cancelled": true,
+          "evaNumber": "8006719"
+        },
+        "differingDestination": {
+          "evaNumber": "8000207"
+        },
+        "headerAdministrationId": "NXRB",
+        "headerJourneyNumber": 17362,
+        "origin": {
+          "evaNumber": "8001085"
+        },
+        "scheduledStartTime": "2026-12-12T18:43:00+01:00",
+        "transportAtStart": {
+          "administrationId": "NXRB",
+          "category": "NX",
+          "categoryInternal": "DRB",
+          "dfid": "17362",
+          "dtid": "de:nrw:rb48:",
+          "journeyDescription": "RB48",
+          "journeyNumber": 17362,
+          "label": "Rhein-Wupper-Bahn",
+          "line": {
+            "name": "RB48"
+          },
+          "operationalJourneyNumber": "17362",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        10,
+        21,
+        13,
+        22,
+        23,
+        27
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:71",
+        "name": "1 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:71",
+        "name": "1 A-C"
+      },
+      "time": "2026-12-12T19:25:00+01:00",
+      "timeSchedule": "2026-12-12T19:25:00+01:00",
+      "timeType": "SCHEDULE",
+      "transport": {
+        "administrationId": "NXRB",
+        "category": "NX",
+        "categoryInternal": "DRB",
+        "dfid": "17362",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8006719"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb48:",
+        "journeyDescription": "RB48",
+        "journeyNumber": 17362,
+        "label": "Rhein-Wupper-Bahn",
+        "line": {
+          "name": "RB48"
+        },
+        "operationalJourneyNumber": "17362",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "cancelled": true,
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 4,
+            "evaNumber": "8000209"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 9,
+            "evaNumber": "8003669"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 5,
+            "evaNumber": "8000853"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 10,
+            "evaNumber": "8003616"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 2,
+            "evaNumber": "8000087"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 11,
+            "evaNumber": "8002490"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 7,
+            "evaNumber": "8000138"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 6,
+            "evaNumber": "8006718"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 3,
+            "evaNumber": "8000266"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 8,
+            "evaNumber": "8006596"
+          }
+        ]
+      }
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-63779c5c-b0d1-3d45-874d-aa277352a5ce",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000253"
+        },
+        "headerAdministrationId": "8003H5",
+        "headerJourneyNumber": 10628,
+        "origin": {
+          "evaNumber": "8003368"
+        },
+        "scheduledStartTime": "2026-12-12T19:19:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003H5",
+          "category": "RB",
+          "categoryInternal": "NRB",
+          "dfid": "de:nrw:rb27::10628|1915",
+          "dtid": "de:nrw:rb27:",
+          "journeyDescription": "RB27",
+          "journeyNumber": 10628,
+          "label": "Rhein-Erft-Bahn",
+          "line": {
+            "name": "RB27"
+          },
+          "operationalJourneyNumber": "10628",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        14,
+        24,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8"
+      },
+      "time": "2026-12-12T19:25:00+01:00",
+      "timeSchedule": "2026-12-12T19:25:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003H5",
+        "category": "RB",
+        "categoryInternal": "NRB",
+        "dfid": "de:nrw:rb27::10628|1915",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000253"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb27:",
+        "journeyDescription": "RB27",
+        "journeyNumber": 10628,
+        "label": "Rhein-Erft-Bahn",
+        "line": {
+          "name": "RB27"
+        },
+        "operationalJourneyNumber": "10628",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000208"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000133"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000318"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-9b02d709-80c8-35c5-b050-c1018d3c33d8",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000001"
+        },
+        "headerAdministrationId": "800338",
+        "headerJourneyNumber": 10926,
+        "origin": {
+          "evaNumber": "8000046"
+        },
+        "scheduledStartTime": "2026-12-12T17:09:00+01:00",
+        "transportAtStart": {
+          "administrationId": "800338",
+          "category": "RE",
+          "categoryInternal": "NRE",
+          "dfid": "de:nrw:re9::10926|1709",
+          "dtid": "de:nrw:re9:",
+          "journeyDescription": "RE9",
+          "journeyNumber": 10926,
+          "label": "Rhein-Sieg-Express",
+          "line": {
+            "name": "RE9"
+          },
+          "operationalJourneyNumber": "10926",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        1,
+        6,
+        21,
+        13,
+        23,
+        28
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 A-C"
+      },
+      "time": "2026-12-12T19:26:00+01:00",
+      "timeSchedule": "2026-12-12T18:47:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800338",
+        "category": "RE",
+        "categoryInternal": "NRE",
+        "dfid": "de:nrw:re9::10926|1709",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000001"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re9:",
+        "journeyDescription": "RE9",
+        "journeyNumber": 10926,
+        "label": "Rhein-Sieg-Express",
+        "line": {
+          "name": "RE9"
+        },
+        "operationalJourneyNumber": "10926",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000208"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000178"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000084"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-c3f606ab-9859-3765-a10f-c3fe50d0029e",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8003372"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 31616,
+        "origin": {
+          "evaNumber": "8000098"
+        },
+        "scheduledStartTime": "2026-12-12T17:48:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s6::31616|1748",
+          "dtid": "de:nrw:s6:",
+          "journeyDescription": "S6",
+          "journeyNumber": 31616,
+          "line": {
+            "name": "S6"
+          },
+          "operationalJourneyNumber": "31616",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        13,
+        14,
+        29
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:27:00+01:00",
+      "timeSchedule": "2026-12-12T19:24:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s6::31616|1748",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003372"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s6:",
+        "journeyDescription": "S6",
+        "journeyNumber": 31616,
+        "line": {
+          "name": "S6"
+        },
+        "operationalJourneyNumber": "31616",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003392"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-50ab6fc9-acfd-30e3-aadf-1e1f4ad4f9a9",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000105"
+        },
+        "differingOrigin": {
+          "evaNumber": "8400621"
+        },
+        "headerAdministrationId": "84",
+        "headerJourneyNumber": 129,
+        "origin": {
+          "cancelled": true,
+          "evaNumber": "8400058"
+        },
+        "scheduledStartTime": "2026-12-12T16:33:00+01:00",
+        "transportAtStart": {
+          "administrationId": "84",
+          "category": "ICE",
+          "categoryInternal": "ICE",
+          "journeyDescription": "ICE 129",
+          "journeyNumber": 129,
+          "operationalJourneyNumber": "129",
+          "type": "HIGH_SPEED_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        15,
+        13,
+        16,
+        30
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:76",
+        "name": "6 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:76",
+        "name": "6 A-C"
+      },
+      "time": "2026-12-12T19:27:00+01:00",
+      "timeSchedule": "2026-12-12T19:18:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "84",
+        "category": "ICE",
+        "categoryInternal": "ICE",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000105"
+            }
+          ]
+        },
+        "journeyDescription": "ICE 129",
+        "journeyNumber": 129,
+        "label": "ICE International",
+        "operationalJourneyNumber": "129",
+        "type": "HIGH_SPEED_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8005556"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8070003"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-bca74b09-b208-3440-ad47-3982e717aa9e",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000899"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 33194,
+        "origin": {
+          "evaNumber": "8000274"
+        },
+        "scheduledStartTime": "2026-12-12T18:26:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s11::33194|1826",
+          "dtid": "de:nrw:s11:",
+          "journeyDescription": "S11",
+          "journeyNumber": 33194,
+          "line": {
+            "name": "S11"
+          },
+          "operationalJourneyNumber": "33194",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        11,
+        12,
+        13,
+        14,
+        31
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:28:00+01:00",
+      "timeSchedule": "2026-12-12T19:27:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s11::33194|1826",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000899"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s11:",
+        "journeyDescription": "S11",
+        "journeyNumber": 33194,
+        "line": {
+          "name": "S11"
+        },
+        "operationalJourneyNumber": "33194",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000209"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003367"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-c39d11db-7d34-3f37-9a17-b15b5c7a7198",
+      "journeyInfo": {
+        "destination": {
+          "cancelled": true,
+          "evaNumber": "8000135"
+        },
+        "differingDestination": {
+          "evaNumber": "8003330"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 32024,
+        "origin": {
+          "evaNumber": "8000084"
+        },
+        "scheduledStartTime": "2026-12-12T18:43:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s19::32024|1843",
+          "dtid": "de:nrw:s19:",
+          "journeyDescription": "S19",
+          "journeyNumber": 32024,
+          "line": {
+            "name": "S19"
+          },
+          "operationalJourneyNumber": "32024",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        2,
+        14,
+        24,
+        25
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:28:00+01:00",
+      "timeSchedule": "2026-12-12T19:21:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s19::32024|1843",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000135"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s19:",
+        "journeyDescription": "S19",
+        "journeyNumber": 32024,
+        "line": {
+          "name": "S19"
+        },
+        "operationalJourneyNumber": "32024",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8003320"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003358"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 4,
+            "evaNumber": "8004873"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 5,
+            "evaNumber": "8005629"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-a9976017-b15b-3c5e-8395-b89bf0d949aa",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000030"
+        },
+        "headerAdministrationId": "8003G1",
+        "headerJourneyNumber": 10280,
+        "origin": {
+          "evaNumber": "8003368"
+        },
+        "scheduledStartTime": "2026-12-12T19:23:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003G1",
+          "category": "RB",
+          "categoryInternal": "NRB",
+          "journeyDescription": "RB38",
+          "journeyNumber": 10280,
+          "label": "Erft-Bahn",
+          "line": {
+            "name": "RB38"
+          },
+          "operationalJourneyNumber": "10280",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        9,
+        13,
+        14,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:77",
+        "name": "7 D-G"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:77",
+        "name": "7 D-G"
+      },
+      "time": "2026-12-12T19:29:00+01:00",
+      "timeSchedule": "2026-12-12T19:29:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003G1",
+        "category": "RB",
+        "categoryInternal": "NRB",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000030"
+            }
+          ]
+        },
+        "journeyDescription": "RB38",
+        "journeyNumber": 10280,
+        "label": "Erft-Bahn",
+        "line": {
+          "name": "RB38"
+        },
+        "operationalJourneyNumber": "10280",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000208"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000178"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8006659"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-f1965da5-a1a3-37fb-a47d-be354f6e89b2",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000012"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 33252,
+        "origin": {
+          "evaNumber": "8000208"
+        },
+        "scheduledStartTime": "2026-12-12T19:24:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s12::33252|1924",
+          "dtid": "de:nrw:s12:",
+          "journeyDescription": "S12",
+          "journeyNumber": 33252,
+          "line": {
+            "name": "S12"
+          },
+          "operationalJourneyNumber": "33252",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        13,
+        14
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:31:00+01:00",
+      "timeSchedule": "2026-12-12T19:30:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s12::33252|1924",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000012"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s12:",
+        "journeyDescription": "S12",
+        "journeyNumber": 33252,
+        "line": {
+          "name": "S12"
+        },
+        "operationalJourneyNumber": "33252",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000135"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8005556"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-3554d801-23ef-3bad-8201-544c159f8892",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000242"
+        },
+        "headerAdministrationId": "NXRE",
+        "headerJourneyNumber": 28530,
+        "origin": {
+          "evaNumber": "8000206"
+        },
+        "scheduledStartTime": "2026-12-12T18:16:00+01:00",
+        "transportAtStart": {
+          "administrationId": "NXRE",
+          "category": "NX",
+          "categoryInternal": "DRE",
+          "dfid": "28530",
+          "dtid": "de:nrw:re5:",
+          "journeyDescription": "RE5",
+          "journeyNumber": 28530,
+          "label": "RRX Rhein-Ruhr-Express",
+          "line": {
+            "name": "RE5"
+          },
+          "operationalJourneyNumber": "28530",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        8,
+        20,
+        21,
+        22,
+        23,
+        27,
+        32
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:71",
+        "name": "1 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:71",
+        "name": "1 A-C"
+      },
+      "time": "2026-12-12T19:31:00+01:00",
+      "timeSchedule": "2026-12-12T19:31:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "NXRE",
+        "category": "NX",
+        "categoryInternal": "DRE",
+        "dfid": "28530",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000242"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re5:",
+        "journeyDescription": "RE5",
+        "journeyNumber": 28530,
+        "label": "RRX Rhein-Ruhr-Express",
+        "line": {
+          "name": "RE5"
+        },
+        "operationalJourneyNumber": "28530",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000085"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000086"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "cancelled": true,
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-811b63ba-7362-3327-8270-f5d53dd7ead7",
+      "journeyInfo": {
+        "destination": {
+          "cancelled": true,
+          "evaNumber": "8000274"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 33131,
+        "journeyCancelled": true,
+        "origin": {
+          "cancelled": true,
+          "evaNumber": "8000899"
+        },
+        "scheduledStartTime": "2026-12-12T19:13:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s11::33131|1913",
+          "dtid": "de:nrw:s11:",
+          "journeyDescription": "S11",
+          "journeyNumber": 33131,
+          "line": {
+            "name": "S11"
+          },
+          "operationalJourneyNumber": "33131",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        11,
+        12,
+        13,
+        14,
+        31
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:34:00+01:00",
+      "timeSchedule": "2026-12-12T19:34:00+01:00",
+      "timeType": "SCHEDULE",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s11::33131|1913",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000274"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s11:",
+        "journeyDescription": "S11",
+        "journeyNumber": 33131,
+        "line": {
+          "name": "S11"
+        },
+        "operationalJourneyNumber": "33131",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "cancelled": true,
+            "displayPriority": 1,
+            "evaNumber": "8003392"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 7,
+            "evaNumber": "8003372"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 2,
+            "evaNumber": "8003360"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 3,
+            "evaNumber": "8003371"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 8,
+            "evaNumber": "8003362"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 4,
+            "evaNumber": "8003365"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 5,
+            "evaNumber": "8003366"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 9,
+            "evaNumber": "8079140"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 10,
+            "evaNumber": "8003373"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 12,
+            "evaNumber": "8001507"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 6,
+            "evaNumber": "8001506"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 13,
+            "evaNumber": "8004434"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 14,
+            "evaNumber": "8004335"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 11,
+            "evaNumber": "8004462"
+          },
+          {
+            "cancelled": true,
+            "displayPriority": 15,
+            "evaNumber": "8004317"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-806a7686-0222-38b8-82f8-9c4d3a2047b3",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000206"
+        },
+        "headerAdministrationId": "NXRE",
+        "headerJourneyNumber": 28529,
+        "origin": {
+          "evaNumber": "8000242"
+        },
+        "scheduledStartTime": "2026-12-12T18:11:00+01:00",
+        "transportAtStart": {
+          "administrationId": "NXRE",
+          "category": "NX",
+          "categoryInternal": "DRE",
+          "dfid": "28529",
+          "dtid": "de:nrw:re5:",
+          "journeyDescription": "RE5",
+          "journeyNumber": 28529,
+          "label": "RRX Rhein-Ruhr-Express",
+          "line": {
+            "name": "RE5"
+          },
+          "operationalJourneyNumber": "28529",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        20,
+        21,
+        22,
+        23
       ],
       "platform": {
         "ifopt": "de:05315:11201:7:79",
@@ -1314,14 +2153,14 @@
         "ifopt": "de:05315:11201:7:79",
         "name": "9 D-G"
       },
-      "time": "2026-12-12T00:56:00+01:00",
-      "timeSchedule": "2026-12-12T00:56:00+01:00",
+      "time": "2026-12-12T19:35:00+01:00",
+      "timeSchedule": "2026-12-12T19:32:00+01:00",
       "timeType": "PREVIEW",
       "transport": {
-        "administrationId": "TR",
-        "category": "TR",
-        "categoryInternal": "DRB",
-        "dfid": "25401/2026-12-12",
+        "administrationId": "NXRE",
+        "category": "NX",
+        "categoryInternal": "DRE",
+        "dfid": "28529",
         "direction": {
           "stopPlaces": [
             {
@@ -1329,13 +2168,14 @@
             }
           ]
         },
-        "dtid": "26",
-        "journeyDescription": "RB26",
-        "journeyNumber": 25401,
+        "dtid": "de:nrw:re5:",
+        "journeyDescription": "RE5",
+        "journeyNumber": 28529,
+        "label": "RRX Rhein-Ruhr-Express",
         "line": {
-          "name": "RB26"
+          "name": "RE5"
         },
-        "operationalJourneyNumber": "25401",
+        "operationalJourneyNumber": "28529",
         "type": "REGIONAL_TRAIN",
         "via": [
           {
@@ -1353,20 +2193,1225 @@
         ]
       },
       "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-ebf36370-e981-3fa3-8b62-c91d470206b2",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8003330"
+        },
+        "headerAdministrationId": "NXRE",
+        "headerJourneyNumber": 89728,
+        "origin": {
+          "evaNumber": "8000252"
+        },
+        "scheduledStartTime": "2026-12-12T15:28:00+01:00",
+        "transportAtStart": {
+          "administrationId": "NXRE",
+          "category": "NX",
+          "categoryInternal": "DRE",
+          "dfid": "89728",
+          "dtid": "de:nrw:re6:",
+          "journeyDescription": "RE6",
+          "journeyNumber": 89728,
+          "label": "RRX Rhein-Ruhr-Express",
+          "line": {
+            "name": "RE6"
+          },
+          "operationalJourneyNumber": "89728",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        20,
+        21,
+        22,
+        23,
+        26
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:73",
+        "name": "3 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:73",
+        "name": "3 A-C"
+      },
+      "time": "2026-12-12T19:36:00+01:00",
+      "timeSchedule": "2026-12-12T18:57:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "NXRE",
+        "category": "NX",
+        "categoryInternal": "DRE",
+        "dfid": "89728",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003330"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re6:",
+        "journeyDescription": "RE6",
+        "journeyNumber": 89728,
+        "label": "RRX Rhein-Ruhr-Express",
+        "line": {
+          "name": "RE6"
+        },
+        "operationalJourneyNumber": "89728",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-b62e1bac-c1e4-373a-abce-243e7182b88f",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000098"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 31631,
+        "origin": {
+          "evaNumber": "8003372"
+        },
+        "scheduledStartTime": "2026-12-12T19:31:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s6::31631|1931",
+          "dtid": "de:nrw:s6:",
+          "journeyDescription": "S6",
+          "journeyNumber": 31631,
+          "line": {
+            "name": "S6"
+          },
+          "operationalJourneyNumber": "31631",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        13,
+        14
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:38:00+01:00",
+      "timeSchedule": "2026-12-12T19:37:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s6::31631|1931",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000098"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s6:",
+        "journeyDescription": "S6",
+        "journeyNumber": 31631,
+        "line": {
+          "name": "S6"
+        },
+        "operationalJourneyNumber": "31631",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000209"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000085"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-d3872a3b-2866-3ee1-9d5f-a7d1645aaea1",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8003392"
+        },
+        "differingOrigin": {
+          "evaNumber": "8003297"
+        },
+        "headerAdministrationId": "800352",
+        "headerJourneyNumber": 10569,
+        "origin": {
+          "cancelled": true,
+          "evaNumber": "8003782"
+        },
+        "scheduledStartTime": "2026-12-12T17:32:00+01:00",
+        "transportAtStart": {
+          "administrationId": "800352",
+          "category": "RB",
+          "categoryInternal": "NRB",
+          "dfid": "de:nrw:rb25::10569|1732",
+          "dtid": "de:nrw:rb25:",
+          "journeyDescription": "RB25",
+          "journeyNumber": 10569,
+          "label": "Oberbergische Bahn",
+          "line": {
+            "name": "RB25"
+          },
+          "operationalJourneyNumber": "10569",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        7,
+        3,
+        4,
+        5,
+        14,
+        24,
+        23,
+        26
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:38:00+01:00",
+      "timeSchedule": "2026-12-12T19:37:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800352",
+        "category": "RB",
+        "categoryInternal": "NRB",
+        "dfid": "de:nrw:rb25::10569|1732",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003392"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb25:",
+        "journeyDescription": "RB25",
+        "journeyNumber": 10569,
+        "label": "Oberbergische Bahn",
+        "line": {
+          "name": "RB25"
+        },
+        "operationalJourneyNumber": "10569",
+        "type": "REGIONAL_TRAIN"
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-f418c002-f6a3-38e9-9a4a-d0faa8a2d03f",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8001085"
+        },
+        "headerAdministrationId": "NXRB",
+        "headerJourneyNumber": 17363,
+        "origin": {
+          "evaNumber": "8006719"
+        },
+        "scheduledStartTime": "2026-12-12T18:43:00+01:00",
+        "transportAtStart": {
+          "administrationId": "NXRB",
+          "category": "NX",
+          "categoryInternal": "DRB",
+          "dfid": "17363",
+          "dtid": "de:nrw:rb48:",
+          "journeyDescription": "RB48",
+          "journeyNumber": 17363,
+          "label": "Rhein-Wupper-Bahn",
+          "line": {
+            "name": "RB48"
+          },
+          "operationalJourneyNumber": "17363",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        21,
+        13,
+        22,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 D-G"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 D-G"
+      },
+      "time": "2026-12-12T19:38:00+01:00",
+      "timeSchedule": "2026-12-12T19:36:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "NXRB",
+        "category": "NX",
+        "categoryInternal": "DRB",
+        "dfid": "17363",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8001085"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb48:",
+        "journeyDescription": "RB48",
+        "journeyNumber": 17363,
+        "label": "Rhein-Wupper-Bahn",
+        "line": {
+          "name": "RB48"
+        },
+        "operationalJourneyNumber": "17363",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003363"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000044"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8001082"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-35cb2141-9f73-3462-8629-fd01b090fc1c",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8001006"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 32026,
+        "origin": {
+          "evaNumber": "8005575"
+        },
+        "scheduledStartTime": "2026-12-12T19:16:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s19::32026|1916",
+          "dtid": "de:nrw:s19:",
+          "journeyDescription": "S19",
+          "journeyNumber": 32026,
+          "line": {
+            "name": "S19"
+          },
+          "operationalJourneyNumber": "32026",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        2,
+        14,
+        24
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:41:00+01:00",
+      "timeSchedule": "2026-12-12T19:41:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s19::32026|1916",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8001006"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s19:",
+        "journeyDescription": "S19",
+        "journeyNumber": 32026,
+        "line": {
+          "name": "S19"
+        },
+        "operationalJourneyNumber": "32026",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8003330"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000135"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-efe979e9-459c-3ef2-be51-0a09573af06a",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000208"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 33253,
+        "origin": {
+          "evaNumber": "8000012"
+        },
+        "scheduledStartTime": "2026-12-12T18:20:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s12::33253|1820",
+          "dtid": "de:nrw:s12:",
+          "journeyDescription": "S12",
+          "journeyNumber": 33253,
+          "line": {
+            "name": "S12"
+          },
+          "operationalJourneyNumber": "33253",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        1,
+        13,
+        14
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:44:00+01:00",
+      "timeSchedule": "2026-12-12T19:30:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s12::33253|1820",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000208"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s12:",
+        "journeyDescription": "S12",
+        "journeyNumber": 33253,
+        "line": {
+          "name": "S12"
+        },
+        "operationalJourneyNumber": "33253",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003392"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-3917687c-a6c6-3675-b06b-bca432fa7553",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8003368"
+        },
+        "headerAdministrationId": "8003H5",
+        "headerJourneyNumber": 10635,
+        "origin": {
+          "evaNumber": "8000253"
+        },
+        "scheduledStartTime": "2026-12-12T18:41:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003H5",
+          "category": "RB",
+          "categoryInternal": "NRB",
+          "dfid": "de:nrw:rb27::10635|1841",
+          "dtid": "de:nrw:rb27:",
+          "journeyDescription": "RB27",
+          "journeyNumber": 10635,
+          "label": "Rhein-Erft-Bahn",
+          "line": {
+            "name": "RB27"
+          },
+          "operationalJourneyNumber": "10635",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        14,
+        24,
+        23,
+        33
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:74",
+        "name": "4 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:74",
+        "name": "4 A-C"
+      },
+      "time": "2026-12-12T19:45:00+01:00",
+      "timeSchedule": "2026-12-12T19:38:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003H5",
+        "category": "RB",
+        "categoryInternal": "NRB",
+        "dfid": "de:nrw:rb27::10635|1841",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003368"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb27:",
+        "journeyDescription": "RB27",
+        "journeyNumber": 10635,
+        "label": "Rhein-Erft-Bahn",
+        "line": {
+          "name": "RB27"
+        },
+        "operationalJourneyNumber": "10635",
+        "type": "REGIONAL_TRAIN"
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-7eb1df70-442f-386c-9597-05ff2178198e",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8003372"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 31694,
+        "origin": {
+          "evaNumber": "8000085"
+        },
+        "scheduledStartTime": "2026-12-12T18:50:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s6::31694|1850",
+          "dtid": "de:nrw:s6:",
+          "journeyDescription": "S6",
+          "journeyNumber": 31694,
+          "line": {
+            "name": "S6"
+          },
+          "operationalJourneyNumber": "31694",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        13,
+        14
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:45:00+01:00",
+      "timeSchedule": "2026-12-12T19:44:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s6::31694|1850",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003372"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s6:",
+        "journeyDescription": "S6",
+        "journeyNumber": 31694,
+        "line": {
+          "name": "S6"
+        },
+        "operationalJourneyNumber": "31694",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003392"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-0f26471e-00a4-35e5-8c5b-9d45796adf48",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000211"
+        },
+        "headerAdministrationId": "NXRE",
+        "headerJourneyNumber": 17429,
+        "origin": {
+          "evaNumber": "8000316"
+        },
+        "scheduledStartTime": "2026-12-12T17:08:00+01:00",
+        "transportAtStart": {
+          "administrationId": "NXRE",
+          "category": "NX",
+          "categoryInternal": "DRE",
+          "dfid": "17429",
+          "dtid": "de:nrw:re7:",
+          "journeyDescription": "RE7",
+          "journeyNumber": 17429,
+          "label": "Rhein-Münsterland-Express",
+          "line": {
+            "name": "RE7"
+          },
+          "operationalJourneyNumber": "17429",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        20,
+        21,
+        22,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:79",
+        "name": "9 D-G"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:79",
+        "name": "9 D-G"
+      },
+      "time": "2026-12-12T19:45:00+01:00",
+      "timeSchedule": "2026-12-12T19:41:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "NXRE",
+        "category": "NX",
+        "categoryInternal": "DRE",
+        "dfid": "17429",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000211"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re7:",
+        "journeyDescription": "RE7",
+        "journeyNumber": 17429,
+        "label": "Rhein-Münsterland-Express",
+        "line": {
+          "name": "RE7"
+        },
+        "operationalJourneyNumber": "17429",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 2,
+            "evaNumber": "8001506"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000274"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000212"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-b4fdb4c1-fe66-399e-978e-5a9c39b2be5e",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8003158"
+        },
+        "headerAdministrationId": "800352",
+        "headerJourneyNumber": 10445,
+        "origin": {
+          "evaNumber": "8003368"
+        },
+        "scheduledStartTime": "2026-12-12T19:40:00+01:00",
+        "transportAtStart": {
+          "administrationId": "800352",
+          "category": "RB",
+          "categoryInternal": "NRB",
+          "dfid": "de:nrw:rb24::10445|1940",
+          "dtid": "de:nrw:rb24:",
+          "journeyDescription": "RB24",
+          "journeyNumber": 10445,
+          "label": "Eifel-Bahn",
+          "line": {
+            "name": "RB24"
+          },
+          "operationalJourneyNumber": "10445",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        14,
+        24,
+        23
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:75",
+        "name": "5"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:75",
+        "name": "5"
+      },
+      "time": "2026-12-12T19:46:00+01:00",
+      "timeSchedule": "2026-12-12T19:46:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800352",
+        "category": "RB",
+        "categoryInternal": "NRB",
+        "dfid": "de:nrw:rb24::10445|1940",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8003158"
+            }
+          ]
+        },
+        "dtid": "de:nrw:rb24:",
+        "journeyDescription": "RB24",
+        "journeyNumber": 10445,
+        "label": "Eifel-Bahn",
+        "line": {
+          "name": "RB24"
+        },
+        "operationalJourneyNumber": "10445",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 2,
+            "evaNumber": "8003363"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003361"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000100"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-febd8a1f-9554-35ef-a125-56c0dd0125f2",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8098160"
+        },
+        "headerAdministrationId": "80",
+        "headerJourneyNumber": 957,
+        "origin": {
+          "evaNumber": "8000207"
+        },
+        "scheduledStartTime": "2026-12-12T19:46:00+01:00",
+        "transportAtStart": {
+          "administrationId": "80",
+          "category": "ICE",
+          "categoryInternal": "ICE",
+          "journeyDescription": "ICE 957",
+          "journeyNumber": 957,
+          "operationalJourneyNumber": "957",
+          "type": "HIGH_SPEED_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        15,
+        13,
+        14,
+        16
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:72",
+        "name": "2 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:72",
+        "name": "2 A-C"
+      },
+      "time": "2026-12-12T19:46:00+01:00",
+      "timeSchedule": "2026-12-12T19:46:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "80",
+        "category": "ICE",
+        "categoryInternal": "ICE",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8098160"
+            }
+          ]
+        },
+        "journeyDescription": "ICE 957",
+        "journeyNumber": 957,
+        "operationalJourneyNumber": "957",
+        "type": "HIGH_SPEED_TRAIN",
+        "via": [
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000266"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000152"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8011113"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-cedfc186-4e65-3d7c-99d2-44180600b3bc",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000001"
+        },
+        "headerAdministrationId": "800338",
+        "headerJourneyNumber": 10928,
+        "origin": {
+          "evaNumber": "8000046"
+        },
+        "scheduledStartTime": "2026-12-12T18:09:00+01:00",
+        "transportAtStart": {
+          "administrationId": "800338",
+          "category": "RE",
+          "categoryInternal": "NRE",
+          "dfid": "de:nrw:re9::10928|1809",
+          "dtid": "de:nrw:re9:",
+          "journeyDescription": "RE9",
+          "journeyNumber": 10928,
+          "label": "Rhein-Sieg-Express",
+          "line": {
+            "name": "RE9"
+          },
+          "operationalJourneyNumber": "10928",
+          "type": "REGIONAL_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        1,
+        6,
+        21,
+        13,
+        23,
+        34
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 A-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:78",
+        "name": "8 A-C"
+      },
+      "time": "2026-12-12T19:47:00+01:00",
+      "timeSchedule": "2026-12-12T19:47:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "800338",
+        "category": "RE",
+        "categoryInternal": "NRE",
+        "dfid": "de:nrw:re9::10928|1809",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000001"
+            }
+          ]
+        },
+        "dtid": "de:nrw:re9:",
+        "journeyDescription": "RE9",
+        "journeyNumber": 10928,
+        "label": "Rhein-Sieg-Express",
+        "line": {
+          "name": "RE9"
+        },
+        "operationalJourneyNumber": "10928",
+        "type": "REGIONAL_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000208"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000178"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8000084"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-13d9557f-ac73-332c-ae39-5fed8a763e79",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8000899"
+        },
+        "differingOrigin": {
+          "evaNumber": "8000207"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 33134,
+        "origin": {
+          "cancelled": true,
+          "evaNumber": "8000274"
+        },
+        "scheduledStartTime": "2026-12-12T18:56:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s11::33134|1856",
+          "dtid": "de:nrw:s11:",
+          "journeyDescription": "S11",
+          "journeyNumber": 33134,
+          "line": {
+            "name": "S11"
+          },
+          "operationalJourneyNumber": "33134",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        11,
+        12,
+        13,
+        14,
+        31
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:80",
+        "name": "10 A-B"
+      },
+      "time": "2026-12-12T19:47:00+01:00",
+      "timeSchedule": "2026-12-12T19:47:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s11::33134|1856",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8000899"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s11:",
+        "journeyDescription": "S11",
+        "journeyNumber": 33134,
+        "line": {
+          "name": "S11"
+        },
+        "operationalJourneyNumber": "33134",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8003368"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000209"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003367"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "futureDisruptions": true,
+      "journeyId": "20261212-bbc00bcc-ff54-3b2b-9339-be0bfeade36d",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8800004"
+        },
+        "headerAdministrationId": "80",
+        "headerJourneyNumber": 10,
+        "origin": {
+          "evaNumber": "8000105"
+        },
+        "scheduledStartTime": "2026-12-12T18:33:00+01:00",
+        "transportAtStart": {
+          "administrationId": "80",
+          "category": "ICE",
+          "categoryInternal": "IXB",
+          "journeyDescription": "ICE 10",
+          "journeyNumber": 10,
+          "label": "ICE International",
+          "operationalJourneyNumber": "10",
+          "type": "HIGH_SPEED_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        15,
+        13,
+        16
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:75",
+        "name": "5 D-G"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:75",
+        "name": "5 D-G"
+      },
+      "time": "2026-12-12T19:47:00+01:00",
+      "timeSchedule": "2026-12-12T19:43:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "80",
+        "category": "ICE",
+        "categoryInternal": "IXB",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8800004"
+            }
+          ]
+        },
+        "journeyDescription": "ICE 10",
+        "journeyNumber": 10,
+        "label": "ICE International",
+        "operationalJourneyNumber": "10",
+        "type": "HIGH_SPEED_TRAIN",
+        "via": [
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000001"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8800012"
+          },
+          {
+            "displayPriority": 3,
+            "evaNumber": "8800002"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
+    },
+    {
+      "departureId": "8000207_D_1",
+      "evaNumber": "8000207",
+      "journeyId": "20261212-97692dab-e9a9-394d-9a6c-37248f2fca02",
+      "journeyInfo": {
+        "destination": {
+          "evaNumber": "8005575"
+        },
+        "headerAdministrationId": "8003S",
+        "headerJourneyNumber": 52807,
+        "origin": {
+          "evaNumber": "8000135"
+        },
+        "scheduledStartTime": "2026-12-12T19:12:00+01:00",
+        "transportAtStart": {
+          "administrationId": "8003S",
+          "category": "S",
+          "categoryInternal": "DBS",
+          "dfid": "de:nrw:s19::52807|1912",
+          "dtid": "de:nrw:s19:",
+          "journeyDescription": "S19",
+          "journeyNumber": 52807,
+          "line": {
+            "name": "S19"
+          },
+          "operationalJourneyNumber": "52807",
+          "type": "CITY_TRAIN"
+        },
+        "type": "REGULAR"
+      },
+      "messages": [
+        2,
+        14,
+        24
+      ],
+      "platform": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "platformSchedule": {
+        "ifopt": "de:05315:11201:7:81",
+        "name": "11 B-C"
+      },
+      "time": "2026-12-12T19:48:00+01:00",
+      "timeSchedule": "2026-12-12T19:40:00+01:00",
+      "timeType": "PREVIEW",
+      "transport": {
+        "administrationId": "8003S",
+        "category": "S",
+        "categoryInternal": "DBS",
+        "dfid": "de:nrw:s19::52807|1912",
+        "direction": {
+          "stopPlaces": [
+            {
+              "evaNumber": "8005575"
+            }
+          ]
+        },
+        "dtid": "de:nrw:s19:",
+        "journeyDescription": "S19",
+        "journeyNumber": 52807,
+        "line": {
+          "name": "S19"
+        },
+        "operationalJourneyNumber": "52807",
+        "type": "CITY_TRAIN",
+        "via": [
+          {
+            "displayPriority": 3,
+            "evaNumber": "8003392"
+          },
+          {
+            "displayPriority": 1,
+            "evaNumber": "8000208"
+          },
+          {
+            "displayPriority": 2,
+            "evaNumber": "8000178"
+          }
+        ]
+      },
+      "vehicleSequenceAvailable": true
     }
   ],
   "messages": {
     "attributes": [
-      {
-        "code": "CK",
-        "descriptions": [
-          {
-            "language": "deu",
-            "text": "Komfort Check-in verfügbar - wenn möglich bitte einchecken"
-          }
-        ],
-        "messageID": 2
-      },
       {
         "code": "FK",
         "descriptions": [
@@ -1375,7 +3420,7 @@
             "text": "Fahrradmitnahme begrenzt möglich"
           }
         ],
-        "messageID": 3
+        "messageID": 13
       },
       {
         "code": "EH",
@@ -1385,7 +3430,17 @@
             "text": "Rollstuhl: Einstieg mit Bahnhofs-/Zugpersonal, Anmeldung empfohlen"
           }
         ],
-        "messageID": 4
+        "messageID": 14
+      },
+      {
+        "code": "CK",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Komfort Check-in verfügbar - wenn möglich bitte einchecken"
+          }
+        ],
+        "messageID": 15
       },
       {
         "code": "FR",
@@ -1395,17 +3450,17 @@
             "text": "Fahrradmitnahme reservierungspflichtig"
           }
         ],
-        "messageID": 5
+        "messageID": 16
       },
       {
-        "code": "FB",
+        "code": "RP",
         "descriptions": [
           {
             "language": "deu",
-            "text": "Fahrradmitnahme begrenzt möglich"
+            "text": "Reservierungspflicht"
           }
         ],
-        "messageID": 7
+        "messageID": 18
       },
       {
         "code": "G",
@@ -1415,7 +3470,7 @@
             "text": "Fahrradmitnahme begrenzt möglich"
           }
         ],
-        "messageID": 9
+        "messageID": 20
       },
       {
         "code": "RO",
@@ -1425,7 +3480,7 @@
             "text": "Rollstuhlstellplatz"
           }
         ],
-        "messageID": 10
+        "messageID": 21
       },
       {
         "code": "RG",
@@ -1435,7 +3490,7 @@
             "text": "Barrierefreies Fahrzeug"
           }
         ],
-        "messageID": 11
+        "messageID": 22
       },
       {
         "code": "OC",
@@ -1445,32 +3500,261 @@
             "text": "rollstuhltaugliches WC"
           }
         ],
-        "messageID": 12
+        "messageID": 23
+      },
+      {
+        "code": "FB",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Fahrradmitnahme begrenzt möglich"
+          }
+        ],
+        "messageID": 24
       }
     ],
     "disruptions": [
+      {
+        "cause": "UNKNOWN_CAUSE",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Die Reparatur an der Weiche von Siegburg/Bonn in Richtung Hennef (Sieg) ist beendet. In Kürze fahren die Züge auf dem Streckenabschnitt wieder ohne Einschränkungen. In der Folge kann es noch vereinzelt zu Verspätungen und ggf. zu Teilausfällen kommen. Bitte prüfen Sie den Zuglauf in der Onlinereiseauskunft.",
+            "textShort": "Reparatur an der Weiche von Siegburg/Bonn in Richtung Hennef (Sieg) beendet. Züge verkehren in Kürze ohne Einschränkungen. Vereinzelt kann es noch zu Verspätungen kommen."
+          },
+          {
+            "language": "eng",
+            "text": "The repair at the switch from Siegburg/Bonn towards Hennef (Sieg) has been completed. Trains on the route will soon be running again without restrictions. As a result, there may still be occasional delays and possibly partial cancellations. Please check the train flow in the online travel report.",
+            "textShort": "Repair completed at the switch from Siegburg/Bonn towards Hennef (Sieg). Trains will run without restrictions shortly. There may still be delays in some cases."
+          }
+        ],
+        "displayPriority": 20,
+        "disruptionCommunicationID": "058eee43-7603-4ac2-ba5e-87ff10b31247",
+        "disruptionID": "c61f7605-9a42-46af-af3c-2f60c4a33bae",
+        "effect": "IMPAIRMENT",
+        "messageID": 1
+      },
       {
         "cause": "CONSTRUCTION",
         "descriptions": [
           {
             "language": "deu",
-            "text": "Aufgrund von Bauarbeiten kommt es bei den Zügen der Linien RE 1 (RRX) und RE 6 (RRX) in verschiedenen Nächten vom 29.11.2026 bis zum 12.12.2026 zu Haltausfällen in Düsseldorf Flughafen und Duisburg Hbf.Bei den Zügen der Linie RE 1 (RRX) kommt es in den Nächten vom 29.11.2026 bis zum 05.12.2026 sowie vom 06.12.2026 bis zum 09.12.2026 jeweils zwischen 22:00 Uhr und 05:00 Uhr zu Haltausfällen in Düsseldorf Flughafen und Duisburg Hbf. Bei den Zügen der Linie RE 6 (RRX) kommt es in den Nächten vom 29.11.2026 bis zum 12.12.2026 jeweils zwischen 22:17 Uhr und 02:55 Uhr zu Haltausfällen in Düsseldorf Flughafen und Duisburg Hbf. Ein Ersatzverkehr (SEV) mit Bussen ist eingerichtet. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link: https://zuginfo.nrw?msg=141797.",
-            "textShort": "Aufgrund von Bauarbeiten kommt es bei den Zügen der Linien RE 1 (RRX) und RE 6 (RRX) in verschiedenen Nächten vom 29.11.2026 bis zum 12.12.2026 zu Haltausfällen in Düsseldorf Flughafen und Duisburg Hbf. Ein Ersatzverkehr (SEV) mit Bussen ist eingerichtet."
+            "text": "Aufgrund von Sanierungsarbeiten kommt es vom 10.07.2026 (21:00 Uhr) bis 13.12.2026 (03:00 Uhr) zu Teilausfällen auf der Linie S 19 zwischen Blankenberg (Sieg) und Au (Sieg).Als Ersatz können die Züge der Linie S 12 genutzt werden. Im Schülerverkehr ist zudem ein Ersatzverkehr (SEV) mit Bussen eingerichtet. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link: https://zuginfo.nrw?msg=133727",
+            "textShort": "Aufgrund von Sanierungsarbeiten kommt es vom 10.07.2026 (21:00 Uhr) bis 13.12.2026 (03:00 Uhr) zu Teilausfällen auf der Linie S 19 zwischen Blankenberg (Sieg) und Au (Sieg).Als Ersatz können die Züge der Linie S 12 genutzt werden. Im Schülerverkehr ist zudem ein Ersatzverkehr (SEV) eingerichtet."
           },
           {
             "language": "eng",
-            "text": "Due to construction work, trains on lines RE 1 (RRX) and RE 6 (RRX) will not stop at Düsseldorf Airport and Duisburg Central Station on various nights from November 29, 2026, through December 12, 2026.For trains on the RE 1 (RRX) line, there will be skipped stops at Düsseldorf Airport and Duisburg Central Station on the nights from November 29, 2026, through December 5, 2026, as well as from December 6, 2026, through December 9,2026, between 10:00 p.m. and 5:00 a.m., there will be no stops at Düsseldorf Airport and Duisburg Central Station. For trains on the RE 6 (RRX), there will be skipped stops at Düsseldorf Airport and Duisburg Central Station on the nights from November 29, 2026, through December 12, 2026, between 10:17 p.m. and 2:55 a.m. each night. A replacement bus service (SEV) has been set up. For more information, visit zuginfo.nrw or follow this link: https://zuginfo.nrw?msg=141797.",
-            "textShort": "Due to construction work, trains on lines RE 1 (RRX) and RE 6 (RRX) will not stop at Düsseldorf Airport and Duisburg Central Station on various nights from November 29, 2026, through December 12, 2026. A bus replacement service has been set up."
+            "text": "Due to renovation work, there will be partial cancellations on the S 19 line between Blankenberg (Sieg) and Au (Sieg) from 10.07.2026 (21:00) to 13.12.2026 (03:00). The S 12 trains can be used as a replacement. Alternative bus service (SEV) has also been set up for school transport. For more information, please visit zuginfo.nrw or at the following link: https://zuginfo.nrw?msg=133727",
+            "textShort": "Due to renovation work, there will be partial cancellations on the S 19 line between Blankenberg (Sieg) and Au (Sieg) from 10.07.2026 (21:00) to 13.12.2026 (03:00). The S 12 trains can be used as a replacement. Alternative transport (SEV) has also been set up for school transport."
           }
         ],
         "displayPriority": 60,
-        "disruptionCommunicationID": "ca1d28f1-a8ac-47c6-969c-8d97ef15c9e2",
-        "disruptionID": "d66b5e91-182a-469a-87e9-46084803f991",
+        "disruptionCommunicationID": "938a5fba-02d9-4e90-b7cb-d663422d78bd",
+        "disruptionID": "5b73922e-942e-4bd5-b38c-725c1629d373",
         "effect": "OTHER_EFFECT",
-        "messageID": 1
+        "messageID": 2
+      },
+      {
+        "cause": "CONSTRUCTION",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Aufgrund von Bahnsteigarbeiten kommt es bei den Zügen der Linie RB 25 von Sa, 08.08. (00:00 Uhr) bis Sa, 12.12.2026 (00:00 Uhr) zu Halt- und Teilausfällen zwischen Köln Hansaring und Rösrath. Im Zeitraum von Sa, 08.08. (00:00 Uhr) bis Mo, 07.09.2026 (00:00 Uhr) kommt es zu Haltausfällen in Hoffnungsthal. Nutzen Sie als Alternative die Buslinie 422 bis Rösrath. Des weiteren kommt es bei den Zügen der Relation Köln Hansaring - Gummersbach im Zeitraum von Sa, 08.08.2026 (00:00 Uhr) bis Sa, 12.12.2026 (00:00 Uhr) zu Teilausfällen zwischen Köln Hansaring und Rösrath. Ein Express - Ersatzverkehr (SEV) zwischen Köln Messe/Deutz und Overath ist eingerichtet. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link: https://zuginfo.nrw?msg=128045",
+            "textShort": "Halt- und Teilausfälle von Sa, 08.08. (00:00 Uhr) bis Sa, 12.12.2026 (00:00 Uhr) zwischen Köln Hansaring und Rösrath Ein Ersatzverkehr (SEV) ist eingerichtet"
+          },
+          {
+            "language": "eng",
+            "text": "Due to platform construction work, trains on the RB 25 line will experience delays and partial service suspensions between Cologne Hansaring and Rösrath from Sat, Aug. 8, (12:00 a.m.) through Sat, Dec. 12, 2026 (12:00 a.m.), there will be skipped stops and partial service suspensions between Cologne Hansaring and Rösrath. From Sat, Aug. 8 (12:00 a.m.) through Mon, September 7, 2026 (12:00 a.m.), there will be no stops in Hoffnungsthal. As an alternative, please use bus line 422 to Rösrath. Furthermore, for trains on the Cologne Hansaring–Gummersbach route during the period from Sat, August 8, 2026 (12:00 a.m.) to Saturday, December 12, 2026 (12:00 a.m.), there will be partial service suspensions between Cologne Hansaring and Rösrath. An express replacement service (SEV) has been established between Cologne Messe/Deutz and Overath. For more information, visit zuginfo.nrw or follow this link: https://zuginfo.nrw?msg=128045",
+            "textShort": "Service suspensions and partial service disruptions from Sat, Aug. 8 (12:00 a.m.) through Sat, Dec. 12, 2026 (12:00 a.m.) between Cologne Hansaring and Rösrath. A replacement bus service (SEV) has been set up."
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "9a05d002-d832-4457-ab9f-4de554180865",
+        "disruptionID": "4a34872d-f9d5-42f6-b8c8-88f097a0a71e",
+        "effect": "OTHER_EFFECT",
+        "messageID": 3
+      },
+      {
+        "cause": "CONSTRUCTION",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Aufgrund von Bahnsteigarbeiten kommt es bei den Zügen der Linie RB 25 mit der Relation Köln Hansaring - Gummersbach von Sa, 08.08. (00:00 Uhr) bis Sa, 12.12.2026 (23:59 Uhr) zu Halt- und Teilausfällen zwischen Köln Hansaring und Rösrath. Ein Express - Ersatzverkehr (SEV) zwischen Köln Messe/Deutz und Overath ist eingerichtet. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link: https://zuginfo.nrw?msg=128045.",
+            "textShort": "Halt- und Teilausfälle zwischen Köln Hansaring und Rösrath. Ein Ersatzverkehr (SEV) ist eingerichtet"
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "e7341ad6-828a-4c96-a680-1f1070b843e6",
+        "disruptionID": "6cc24759-ac55-4e36-bd56-873c40c649ae",
+        "effect": "OTHER_EFFECT",
+        "messageID": 4
+      },
+      {
+        "cause": "CONSTRUCTION",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Aufgrund von Bahnsteigarbeiten kommt es bei den Zügen der Linie RB 25 von Sa, 08.08. (00:00 Uhr) bis Sa, 12.12.2026 (00:00 Uhr) zu Halt- und Teilausfällen zwischen Köln Hansaring und Rösrath. Im Zeitraum von Sa, 08.08. (00:00 Uhr) bis Mo, 07.09.2026 (00:00 Uhr) kommt es zu Haltausfällen in Hoffnungsthal. Nutzen Sie als Alternative die Buslinie 422 bis Rösrath. Des weiteren kommt es bei den Zügen der Relation Köln Hansaring - Gummersbach im Zeitraum von Sa, 08.08.2026 (00:00 Uhr) bis Sa, 12.12.2026 (00:00 Uhr) zu Teilausfällen zwischen Köln Hansaring und Rösrath. Ein Express - Ersatzverkehr (SEV) zwischen Köln Messe/Deutz und Overath ist eingerichtet. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link:https://zuginfo.nrw?msg=136275 .",
+            "textShort": "Halt- und Teilausfälle zwischen Köln Hansaring und Rösrath Ein Ersatzverkehr (SEV) ist eingerichtet"
+          },
+          {
+            "language": "eng",
+            "text": "Due to platform construction work, trains on the RB 25 line will experience delays and partial service suspensions between Cologne Hansaring and Rösrath from Sat, Aug. 8, (12:00 a.m.) through Sat, Dec. 12, 2026 (12:00 a.m.), there will be skipped stops and partial service suspensions between Cologne Hansaring and Rösrath. From Sat, Aug. 8 (12:00 a.m.) through Mon, September 7, 2026 (12:00 a.m.), there will be no stops in Hoffnungsthal. As an alternative, please use bus line 422 to Rösrath. Additionally, for trains on the Cologne Hansaring–Gummersbach route, there will be partial service suspensions between Saturday, August 8, 2026 (12:00 a.m.) through Saturday, December 12, 2026 (12:00 a.m.), there will be partial service suspensions between Cologne Hansaring and Rösrath. An express replacement service (SEV) has been set up between Cologne Messe/Deutz and Overath. For more information, visit zuginfo.nrw or follow this link: https://zuginfo.nrw?msg=136275.",
+            "textShort": "Service interruptions and partial service suspensions between Cologne Hansaring and Rösrath. A replacement bus service (SEV) has been set up."
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "f28e49b1-fe60-4241-a704-95a33e498a6f",
+        "disruptionID": "3feb8ec4-89f5-44ae-9960-d60980f57df7",
+        "effect": "OTHER_EFFECT",
+        "messageID": 5
+      },
+      {
+        "cause": "UNKNOWN_CAUSE",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Die Strecke ist zwischen Halver-Oberbrügge und Kierspe nicht befahrbar. Die Beeinträchtigung dauert laut aktueller Prognose voraussichtlich bis in die Abendstunden des 14.12.2026. Der Grund dafür sind witterungsbedingte Beeinträchtigungen. In der Folge kommt es zu Verspätungen und Teilausfällen.  RB 25: Die Züge aus Richtung Köln Hbf enden und beginnen in Kierspe. Die Folge sind Teilausfälle zwischen Kierspe und Lüdenscheid. Ein Ersatzverkehr (SEV) mit drei Bussen der Firma Reisedienst Bärbel Fischer zwischen Kierspe und Lüdenscheid ist eingerichtet. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link: https://zuginfo.nrw?msg=142385.",
+            "textShort": "Strecke zw. Halver-Oberbrügge und Kierspe nicht befahrbar Voraussichtliche Dauer bis in die Abendstunden des 14.12.2026. Grund: Witterungsbedingte Beeinträchtigungen. Es kommt zu Verspätungen und Teilausfällen. Bitte Reiseverbindung vor Abfahrt prüfen."
+          },
+          {
+            "language": "eng",
+            "text": "The route between Halver-Oberbrügge and Kierspe is not passable. According to the current forecast, the impairment is expected to last until the evening hours of 14.12.2026. The reason for this is weather-related adverse effects. As a result, there are delays and partial cancellations. RB 25: Trains from Cologne Central Station end and start in Kierspe. The result is partial cancellations between Kierspe and Lüdenscheid. An alternative service (SEV) with three buses from Reisedienst Bärbel Fischer between Kierspe and Lüdenscheid has been set up. Please check your travel connection just before departure. For more information, visit zuginfo.nrw or at the following link: https://zuginfo.nrw?msg=142385.",
+            "textShort": "Route between Halver-Oberbrügge and Kierspe not passable Expected duration until the evening hours of 14.12.2026. Reason: Weather-related disturbances. There are delays and partial cancellations. Please check the travel connection before departure."
+          }
+        ],
+        "displayPriority": 20,
+        "disruptionCommunicationID": "590c9f49-1507-4860-a3e7-635a81bf00e7",
+        "disruptionID": "8330157e-ab8c-4944-8fbb-01d71ddc192e",
+        "effect": "IMPAIRMENT",
+        "messageID": 7
+      },
+      {
+        "cause": "UNKNOWN_CAUSE",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Auf der Linie RB 48 kommt es zu Einschränkungen. Die Beeinträchtigung dauert voraussichtlich bis 12.12.2026 ca. 23:52 Uhr. Der Grund dafür ist ein kurzfristiger Personalausfall. Es kommt zu Ausfällen auf Teilstrecken sowie zu Ausfällen auf dem gesamten Laufweg. Alternative Reisemöglichkeiten: Für den Komplettausfall zwischen Wuppertal-Oberbarmen und Bonn-Mehlem können Sie von Wuppertal-Oberbarmen bis Köln Messe/Deutz die Züge der Linie RE 7 und zwischen Köln Messe/Deutz und Bonn-Mehlem die Züge der RB 26 nutzen. Für den Teilausfall zwischen Köln Hbf und Wuppertal-Oberbarmen können Sie die Züge der RB 48 nutzen und für den Teilausfall zwischen Bonn-Mehlem und Köln Hbf die Züge der Linie RB 26.",
+            "textShort": "Auf der Linie RB 48 kommt es zu Einschränkungen. Der Grund dafür ist ein kurzfristiger Personalausfall."
+          },
+          {
+            "language": "eng",
+            "text": "There are restrictions on the RB 48 line. The disruption is expected to last until 12.12.2026 around 11:52 p.m. The reason for this is a short-term loss of personnel. There are outages on sections of the route as well as outages along the entire route. Alternative travel options: In case of a complete cancellation between Wuppertal-Oberbarmen and Bonn-Mehlem, you can use the RE 7 trains from Wuppertal-Oberbarmen to Cologne Messe/Deutz and the RB 26 trains between Köln Messe/Deutz and Bonn-Mehlem. For the partial cancellation between Cologne Hbf and Wuppertal-Oberbarmen, you can use the RB 48 trains and for the partial cancellation between Bonn-Mehlem and Cologne Hbf, you can use the RB 26 trains.",
+            "textShort": "There are restrictions on the RB 48 line. The reason for this is a short-term loss of personnel."
+          }
+        ],
+        "displayPriority": 20,
+        "disruptionCommunicationID": "2691f42c-98a8-46cc-b0f1-14ee08c9b708",
+        "disruptionID": "2070c2fa-2c7d-49b4-9e2a-612a24b44481",
+        "effect": "IMPAIRMENT",
+        "messageID": 10
+      },
+      {
+        "cause": "UNKNOWN_CAUSE",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Die Bauarbeiten zwischen Neuss Hbf und Dormagen sind beendet. Streckensperrung aufgehoben. In Kürze fahren die Züge wieder auf der geplanten Strecke mit allen geplanten Halten. In der Folge kann es noch vereinzelt zu Verspätungen und ggf. zu Teilausfällen kommen. Bitte prüfen Sie den Zuglauf in der Onlinereiseauskunft.",
+            "textShort": "Die Bauarbeiten zwischen Neuss Hbf und Dormagen sind beendet."
+          },
+          {
+            "language": "eng",
+            "text": "Construction between Neuss Central Station and Dormagen has been completed. Route closure lifted. The trains will soon be back on the planned route with all planned stops. As a result, there may still be occasional delays and possibly partial cancellations. Please check the train flow in the online travel report.",
+            "textShort": "Construction between Neuss Central Station and Dormagen has been completed."
+          }
+        ],
+        "displayPriority": 20,
+        "disruptionCommunicationID": "76fef6dc-61fe-435f-8c5a-aebb5946ed12",
+        "disruptionID": "fe417795-c1e7-432e-a80a-5212acfa9309",
+        "effect": "IMPAIRMENT",
+        "messageID": 11
+      },
+      {
+        "cause": "CONSTRUCTION",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Aufgrund von Bauarbeiten kommt es bei den Zügen der Linien S 8 und S 11 zu Zug- und Teilausfällen zwischen Düsseldorf Hbf und Neuss Hbf. S 8:  Es kommt in diversen Nächten von So., 04./Mo., 05.10.2026, bis Sa., 24./So., 25.10.2026, zwischen 22:00 Uhr und 05:10 Uhr sowie von So., 25.10.2026 (05:10 Uhr), bis Mo., 26.10.2026 (05:10 Uhr), und von Fr., 11.12.2026 (17:50 Uhr), bis Sa., 12.12.2026 (23:55 Uhr), zu Teilausfällen zwischen Düsseldorf Hbf und Neuss Hbf. S 11: Es kommt in diversen Nächten von So., 04./Mo., 05.10.2026, bis Sa., 24./So., 25.10.2026, zwischen 21:00 Uhr und 05:00 Uhr sowie von So., 25.10.2026 (05:00 Uhr), bis Mo., 26.10.2026 (01:20 Uhr), und von Fr., 11.12.2026 (17:40 Uhr), bis So., 13.12.2026 (01:20 Uhr), zu Teilausfällen zwischen Düsseldorf Flughafen Terminal und Neuss Hbf. Ein Ersatzverkehr (SEV) mit Bussen ist eingerichtet. Weitere Informationen finden Sie auf zuginfo.nrw oder unter folgendem Link: https://zuginfo.nrw?msg=138507 .",
+            "textShort": "Zug- und Teilausfälle zwischen Düsseldorf Hbf und Neuss Hbf. Ein Ersatzverkehr (SEV) ist eingerichtet."
+          },
+          {
+            "language": "eng",
+            "text": "Due to construction work, there will be train cancellations and partial service disruptions on the S 8 and S 11 lines between Düsseldorf Hbf and Neuss Hbf. S 8:  On various nights from Sun., Oct. 4, through Mon., Oct. 5, 2026, to Sat., Oct. 24–25, 2026, between 10:00 p.m. and 5:10 a.m., as well as from Sun., Oct. 25, 2026 (5:10 a.m.), through Mon., Oct. 26, 2026 (5:10 a.m.), and from Fri., Dec. 11, 2026 (5:50 p.m.), through Sat., Dec. 12, 2026 (11:55 p.m.), there will be partial service disruptions between Düsseldorf Central Station and Neuss Central Station. S 11: On various nights from Sun., Oct. 4/Mon., Oct. 5, 2026, through Sat., Oct. 24, and Sun., Oct. 25, 2026, between 9:00 p.m. and 5:00 a.m., as well as from Sun., Oct. 25, 2026 (5:00 a.m.), through Mon., Oct. 26, 2026 (1:20 a.m.), and from Fri., Dec. 11, 2026 (5:40 p.m.), through Sun., Dec. 13, 2026 (1:20 a.m.), there will be partial service disruptions between Düsseldorf Airport Terminal and Neuss Central Station. A replacement bus service (SEV) has been set up. For more information, visit zuginfo.nrw or follow this link: https://zuginfo.nrw?msg=138507 .",
+            "textShort": "Train cancellations and service disruptions between Düsseldorf Central Station and Neuss Central Station. A replacement bus service (SEV) has been set up."
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "f8d32d7b-7649-4cbe-a3c7-befe928d0f75",
+        "disruptionID": "7fc239e3-5114-45b0-87ab-2312bdc11a3c",
+        "effect": "OTHER_EFFECT",
+        "messageID": 12
       }
     ],
     "notes": [
+      {
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Vorankündigung: Aufgrund von Bauarbeiten kommt es vom  13.12.2026 bis 09.07.2027 zu Fahrplanänderungen zwischen Köln Messe/Deutz, Hennef (Sieg) und Siegen Hbf. Bitte informieren Sie sich.",
+            "textShort": "Bauarbeiten vom  13.12.2026 bis zum 09.07.2027. Bitte informieren Sie sich."
+          },
+          {
+            "language": "eng",
+            "text": "Advance Notice: Due to construction work, there will be schedule changes between Cologne Messe/Deutz, Hennef (Sieg), and Siegen Central Station from December 13, 2026, through July 9, 2027. Please check for updates.",
+            "textShort": "Construction work will take place from December 13, 2026, through July 9, 2027. Please stay informed."
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "b2cae021-5151-4c10-9785-5a8c84472b3a",
+        "disruptionID": "5a5b9cf3-3adb-4c58-8cff-ca69846be6c5",
+        "messageID": 6
+      },
+      {
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Bei einigen Fahrten der Linie RE 5 (RRX) kommt es zu einem verminderten Platzangebot. Grund dafür ist die Reparatur an mehreren Zügen. Es kann daher zu einer hohen Auslastung kommen. Nutzen Sie ggf. eine Fahrt früher oder später. Bitte prüfen Sie Ihre Reiseverbindung kurz vor der Abfahrt.",
+            "textShort": "Bei einigen Fahrten der Linie RE 5 (RRX) kommt es zu einem verminderten Platzangebot. Grund dafür ist die Reparatur an mehreren Zügen."
+          },
+          {
+            "language": "eng",
+            "text": "Some trips on the RE 5 (RRX) line result in reduced space. The reason for this is the repair of several trains. This can result in high utilization. You might want to take a trip sooner or later. Please check your travel connection just before departure.",
+            "textShort": "Some trips on the RE 5 (RRX) line result in reduced space. The reason for this is the repair of several trains."
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "27642321-c3aa-4b69-8440-60cf9dabf7cd",
+        "disruptionID": "5940983e-30ba-4618-bc81-c097a70b56e9",
+        "messageID": 8
+      },
+      {
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Hinweis für mobilitätseinschränkte Fahrgäste: An den Bahnhöfen Bergheim (Erft), Zieverich, Paffendorf und Glesch kann die fahrzeuggebundene Einstiegshilfe nicht genutzt werden. Fahrgäste, die an diesen Stationen ein- oder aussteigen möchten und auf Unterstützung angewiesen sind, melden sich bitte vor der Fahrt telefonisch unter: 0211 91309333 oder per Mail unter kundendialog.nrw@deutschebahn.com.",
+            "textShort": "Hinweis für mobilitätseinschränkte Fahrgäste: An den Bahnhöfen Bergheim (Erft), Zieverich, Paffendorf und Glesch kann die fahrzeuggebundene Einstiegshilfe nicht genutzt werden."
+          },
+          {
+            "language": "eng",
+            "text": "Note for passengers with limited mobility: The vehicle-mounted boarding aid cannot be used at the Bergheim (Erft), Zieverich, Paffendorf, and Glesch stations. Passengers who wish to board or disembark at these stations and require assistance should contact us before their trip by phone at 0211 91309333 or by email at kundendialog.nrw@deutschebahn.com.",
+            "textShort": "Note for passengers with limited mobility: The vehicle-mounted boarding aid cannot be used at the Bergheim (Erft), Zieverich, Paffendorf, and Glesch stations."
+          }
+        ],
+        "displayPriority": 60,
+        "disruptionCommunicationID": "0611f4aa-c28c-47ec-baf0-c1e724585903",
+        "disruptionID": "ba5dd412-65ee-4213-b0b4-7605bafdc579",
+        "messageID": 9
+      },
+      {
+        "code": "1000",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "EINSTIEG NUR MIT EUROSTAR TICKET, Geänderte Wagenreihung: 1 Klasse vorne"
+          }
+        ],
+        "messageID": 19
+      },
       {
         "code": "1000",
         "descriptions": [
@@ -1479,29 +3763,29 @@
             "text": "Bitte beachten Sie beim Ein- und Ausstieg im Kurvenbereich den größeren Spalt zwischen Zug und Bahnsteigkante."
           }
         ],
-        "messageID": 14
+        "messageID": 27
       }
     ],
     "risCauseCodes": [
       {
-        "code": "43",
+        "code": "55",
         "descriptions": [
           {
             "language": "deu",
-            "text": "Verspätung eines vorausfahrenden Zuges"
+            "text": "Technischer Defekt an einem anderen Zug"
           }
         ],
-        "messageID": 6
+        "messageID": 17
       },
       {
-        "code": "47",
+        "code": "64",
         "descriptions": [
           {
             "language": "deu",
-            "text": "Verspätete Bereitstellung des Zuges"
+            "text": "Reparatur an einer Weiche"
           }
         ],
-        "messageID": 8
+        "messageID": 25
       },
       {
         "code": "38",
@@ -1511,7 +3795,37 @@
             "text": "Reparatur an der Strecke"
           }
         ],
-        "messageID": 13
+        "messageID": 26
+      },
+      {
+        "code": "48",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Verspätung aus vorheriger Fahrt"
+          }
+        ],
+        "messageID": 28
+      },
+      {
+        "code": "43",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Verspätung eines vorausfahrenden Zuges"
+          }
+        ],
+        "messageID": 29
+      },
+      {
+        "code": "45",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Vorfahrt eines anderen Zuges"
+          }
+        ],
+        "messageID": 30
       },
       {
         "code": "31",
@@ -1521,7 +3835,39 @@
             "text": "Bauarbeiten"
           }
         ],
-        "messageID": 15
+        "messageID": 31
+      },
+      {
+        "code": "61",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Defekte Tür"
+          }
+        ],
+        "messageID": 33
+      },
+      {
+        "code": "51",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Verspätetes Personal aus vorheriger Fahrt"
+          }
+        ],
+        "messageID": 34
+      }
+    ],
+    "risQualityDeviations": [
+      {
+        "code": "82",
+        "descriptions": [
+          {
+            "language": "deu",
+            "text": "Mehrere Wagen fehlen"
+          }
+        ],
+        "messageID": 32
       }
     ]
   },
@@ -1565,48 +3911,59 @@
       "stada": "3320"
     },
     {
-      "evaNumber": "8002553",
-      "ifopt": "de:02000:8002553",
+      "evaNumber": "8003372",
+      "ifopt": "de:05315:15001",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Hamburg-Altona"
+          "name": "Köln-Nippes"
         }
       ],
-      "stada": "2517"
+      "stada": "3337"
     },
     {
-      "evaNumber": "8000261",
-      "ifopt": "de:09162:100",
+      "evaNumber": "8000085",
+      "ifopt": "de:05111:18235",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "München Hbf"
+          "name": "Düsseldorf Hbf"
         }
       ],
-      "stada": "4234"
+      "stada": "1401"
     },
     {
-      "evaNumber": "8000105",
-      "ifopt": "de:06412:10",
+      "evaNumber": "8003368",
+      "ifopt": "de:05315:11901",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Frankfurt(Main)Hbf"
+          "name": "Köln Messe/Deutz"
         }
       ],
-      "stada": "1866"
+      "stada": "3329"
     },
     {
-      "evaNumber": "8000244",
-      "ifopt": "de:08222:2417",
+      "evaNumber": "8000209",
+      "ifopt": "de:05315:19201",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Mannheim Hbf"
+          "name": "Köln-Mülheim"
         }
       ],
-      "stada": "3925"
+      "stada": "3336"
+    },
+    {
+      "evaNumber": "8001584",
+      "ifopt": "de:05111:18263",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Düsseldorf-Benrath"
+        }
+      ],
+      "stada": "1399"
     },
     {
       "evaNumber": "8000096",
@@ -1620,36 +3977,37 @@
       "stada": "6071"
     },
     {
-      "evaNumber": "8089322",
-      "ifopt": "de:05315:11212:2",
+      "evaNumber": "8000152",
+      "ifopt": "de:03241:31",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Köln Hbf (Breslauer Platz)"
-        }
-      ]
-    },
-    {
-      "evaNumber": "8000274",
-      "ifopt": "de:05162:20055",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Neuss Hbf"
+          "name": "Hannover Hbf"
         }
       ],
-      "stada": "4440"
+      "stada": "2545"
     },
     {
-      "evaNumber": "8001506",
-      "ifopt": "de:05162:20268",
+      "evaNumber": "8000087",
+      "ifopt": "de:05122:13800",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Dormagen"
+          "name": "Solingen Hbf"
         }
       ],
-      "stada": "1274"
+      "stada": "5882"
+    },
+    {
+      "evaNumber": "8000266",
+      "ifopt": "de:05124:11376",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Wuppertal Hbf"
+        }
+      ],
+      "stada": "6914"
     },
     {
       "evaNumber": "8000080",
@@ -1663,15 +4021,13 @@
       "stada": "1289"
     },
     {
-      "evaNumber": "8000085",
-      "ifopt": "de:05111:18235",
+      "evaNumber": "8700014",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Düsseldorf Hbf"
+          "name": "Paris Nord"
         }
-      ],
-      "stada": "1401"
+      ]
     },
     {
       "evaNumber": "8000086",
@@ -1694,6 +4050,39 @@
         }
       ],
       "stada": "1690"
+    },
+    {
+      "evaNumber": "8000211",
+      "ifopt": "de:05114:21002",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Krefeld Hbf"
+        }
+      ],
+      "stada": "3403"
+    },
+    {
+      "evaNumber": "8001506",
+      "ifopt": "de:05162:20268",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Dormagen"
+        }
+      ],
+      "stada": "1274"
+    },
+    {
+      "evaNumber": "8000263",
+      "ifopt": "de:05515:41000",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Münster(Westf)Hbf"
+        }
+      ],
+      "stada": "4280"
     },
     {
       "evaNumber": "8000149",
@@ -1751,15 +4140,15 @@
       "stada": "1392"
     },
     {
-      "evaNumber": "8001085",
-      "ifopt": "de:05314:67301",
+      "evaNumber": "8000123",
+      "ifopt": "de:07233:30303",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Bonn-Mehlem"
+          "name": "Gerolstein"
         }
       ],
-      "stada": "771"
+      "stada": "2099"
     },
     {
       "evaNumber": "8003363",
@@ -1771,152 +4160,6 @@
         }
       ],
       "stada": "3324"
-    },
-    {
-      "evaNumber": "8000044",
-      "ifopt": "de:05314:61101",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Bonn Hbf"
-        }
-      ],
-      "stada": "767"
-    },
-    {
-      "evaNumber": "8001082",
-      "ifopt": "de:05314:66101",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Bonn-Bad Godesberg"
-        }
-      ],
-      "stada": "768"
-    },
-    {
-      "evaNumber": "324435",
-      "ifopt": "de:05315:15501:2:21",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Longerich S-Bahn, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "190942",
-      "ifopt": "de:05378:31201:7:65",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "S-Bahnhof, Bergisch Gladbach"
-        }
-      ]
-    },
-    {
-      "evaNumber": "993013",
-      "ifopt": "de:05315:11907:2:61",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Messe/Deutz Bahnhof, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "393002",
-      "ifopt": "de:05315:19101:7:62",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Buchforst, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "249141",
-      "ifopt": "de:05315:19201:2:21",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Mülheim Bahnhof, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "391544",
-      "ifopt": "de:05334:1007:2:64",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Hauptbahnhof, Aachen"
-        }
-      ]
-    },
-    {
-      "evaNumber": "702446",
-      "ifopt": "de:05315:11801:2:62",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Hansaring, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "306224",
-      "ifopt": "de:05315:14201:7:61",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Ehrenfeld Bahnhof, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "809752",
-      "ifopt": "de:05315:13501:7:62",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Müngersdorf Technologiepark, Köln"
-        }
-      ]
-    },
-    {
-      "evaNumber": "8003330",
-      "ifopt": "de:05315:17551",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Köln/Bonn Flughafen",
-          "symbol": "Köln/Bonn $flughafen"
-        }
-      ],
-      "stada": "4762"
-    },
-    {
-      "evaNumber": "8003368",
-      "ifopt": "de:05315:11901",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Köln Messe/Deutz"
-        }
-      ],
-      "stada": "3329"
-    },
-    {
-      "evaNumber": "8003158",
-      "ifopt": "de:05366:77101",
-      "localizedNames": [
-        {
-          "language": "deu",
-          "name": "Kall"
-        }
-      ],
-      "stada": "3088"
     },
     {
       "evaNumber": "8003361",
@@ -1941,44 +4184,147 @@
       "stada": "1734"
     },
     {
-      "evaNumber": "324436",
-      "ifopt": "de:05315:15501:2:22",
+      "evaNumber": "8000046",
+      "ifopt": "de:05970:10097",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Longerich S-Bahn, Köln"
+          "name": "Siegen Hbf"
         }
-      ]
+      ],
+      "stada": "5842"
     },
     {
-      "evaNumber": "324452",
-      "ifopt": "de:05315:15001:7:63",
+      "evaNumber": "8000135",
+      "ifopt": "de:05382:54701",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Nippes, Köln"
+          "name": "Troisdorf"
         }
-      ]
+      ],
+      "stada": "6273"
     },
     {
-      "evaNumber": "324446",
-      "ifopt": "de:05315:15201:2:32",
+      "evaNumber": "8005556",
+      "ifopt": "de:05382:55101",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Geldernstraße/Parkgürtel, Köln"
+          "name": "Siegburg/Bonn"
         }
-      ]
+      ],
+      "stada": "5840"
     },
     {
-      "evaNumber": "383056",
-      "ifopt": "de:05315:18401:7:62",
+      "evaNumber": "8001006",
+      "ifopt": "de:05382:57301",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Frankfurter Straße, Köln"
+          "name": "Blankenberg(Sieg)"
         }
-      ]
+      ],
+      "stada": "684"
+    },
+    {
+      "evaNumber": "8002753",
+      "ifopt": "de:05382:57101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Hennef(Sieg)"
+        }
+      ],
+      "stada": "2688"
+    },
+    {
+      "evaNumber": "8003392",
+      "ifopt": "de:05315:11801",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln Hansaring"
+        }
+      ],
+      "stada": "3331"
+    },
+    {
+      "evaNumber": "8003782",
+      "ifopt": "de:05962:6",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Lüdenscheid"
+        }
+      ],
+      "stada": "3828"
+    },
+    {
+      "evaNumber": "8003297",
+      "ifopt": "de:05962:2677:90",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Kierspe"
+        }
+      ],
+      "stada": "7789"
+    },
+    {
+      "evaNumber": "8003320",
+      "ifopt": "de:05315:18001",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln Trimbornstr"
+        }
+      ],
+      "stada": "3322"
+    },
+    {
+      "evaNumber": "8003358",
+      "ifopt": "de:05315:18401",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln Frankfurter Straße"
+        }
+      ],
+      "stada": "5343"
+    },
+    {
+      "evaNumber": "8002535",
+      "ifopt": "de:05962:3517",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Halver-Oberbrügge"
+        }
+      ],
+      "stada": "7790"
+    },
+    {
+      "evaNumber": "8001213",
+      "ifopt": "de:05962:40",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Lüdenscheid-Brügge(Westf)"
+        }
+      ],
+      "stada": "915"
+    },
+    {
+      "evaNumber": "8001085",
+      "ifopt": "de:05314:67301",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bonn-Mehlem"
+        }
+      ],
+      "stada": "771"
     },
     {
       "evaNumber": "8006719",
@@ -1992,26 +4338,255 @@
       "stada": "6928"
     },
     {
-      "evaNumber": "8000087",
-      "ifopt": "de:05122:13800",
+      "evaNumber": "8003669",
+      "ifopt": "de:05316:21201",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Solingen Hbf"
+          "name": "Leverkusen-Manfort"
         }
       ],
-      "stada": "5882"
+      "stada": "3694"
     },
     {
-      "evaNumber": "8000266",
-      "ifopt": "de:05124:11376",
+      "evaNumber": "8000853",
+      "ifopt": "de:05316:22101",
       "localizedNames": [
         {
           "language": "deu",
-          "name": "Wuppertal Hbf"
+          "name": "Opladen"
         }
       ],
-      "stada": "6914"
+      "stada": "4770"
+    },
+    {
+      "evaNumber": "8003616",
+      "ifopt": "de:05378:33101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Leichlingen"
+        }
+      ],
+      "stada": "3621"
+    },
+    {
+      "evaNumber": "8002490",
+      "ifopt": "de:05158:13892",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Haan"
+        }
+      ],
+      "stada": "2442"
+    },
+    {
+      "evaNumber": "8000138",
+      "ifopt": "de:05158:13970",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Haan-Gruiten"
+        }
+      ],
+      "stada": "2381"
+    },
+    {
+      "evaNumber": "8006718",
+      "ifopt": "de:05124:11302",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Wuppertal-Vohwinkel"
+        }
+      ],
+      "stada": "6937"
+    },
+    {
+      "evaNumber": "8006596",
+      "ifopt": "de:05124:11130",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Wuppertal-Barmen"
+        }
+      ],
+      "stada": "6916"
+    },
+    {
+      "evaNumber": "8000253",
+      "ifopt": "de:05116:23007",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Mönchengladbach Hbf"
+        }
+      ],
+      "stada": "4162"
+    },
+    {
+      "evaNumber": "8000133",
+      "ifopt": "de:05162:20001",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Grevenbroich"
+        }
+      ],
+      "stada": "2263"
+    },
+    {
+      "evaNumber": "8000318",
+      "ifopt": "de:05116:23023",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Rheydt Hbf"
+        }
+      ],
+      "stada": "5260"
+    },
+    {
+      "evaNumber": "8400058",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Amsterdam Centraal"
+        }
+      ]
+    },
+    {
+      "evaNumber": "8400621",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Utrecht Centraal"
+        }
+      ]
+    },
+    {
+      "evaNumber": "8000105",
+      "ifopt": "de:06412:10",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Frankfurt(Main)Hbf"
+        }
+      ],
+      "stada": "1866"
+    },
+    {
+      "evaNumber": "8070003",
+      "ifopt": "de:06412:11511",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Frankfurt(M) Flughafen Fernbf",
+          "symbol": "Frankfurt(M) $flughafen Fernbf"
+        }
+      ],
+      "stada": "7982"
+    },
+    {
+      "evaNumber": "8000274",
+      "ifopt": "de:05162:20055",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Neuss Hbf"
+        }
+      ],
+      "stada": "4440"
+    },
+    {
+      "evaNumber": "8000899",
+      "ifopt": "de:05378:31201",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bergisch Gladbach"
+        }
+      ],
+      "stada": "512"
+    },
+    {
+      "evaNumber": "8003367",
+      "ifopt": "de:05315:19501",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln-Dellbrück"
+        }
+      ],
+      "stada": "3328"
+    },
+    {
+      "evaNumber": "8003330",
+      "ifopt": "de:05315:17551",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln/Bonn Flughafen",
+          "symbol": "Köln/Bonn $flughafen"
+        }
+      ],
+      "stada": "4762"
+    },
+    {
+      "evaNumber": "8004873",
+      "ifopt": "de:05315:17701",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Porz-Wahn"
+        }
+      ],
+      "stada": "5002"
+    },
+    {
+      "evaNumber": "8005629",
+      "ifopt": "de:05382:54801",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Spich"
+        }
+      ],
+      "stada": "5924"
+    },
+    {
+      "evaNumber": "8000030",
+      "ifopt": "de:05362:89101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bedburg(Erft)"
+        }
+      ],
+      "stada": "447"
+    },
+    {
+      "evaNumber": "8006659",
+      "ifopt": "de:05362:88102",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Zieverich"
+        }
+      ],
+      "stada": "7021"
+    },
+    {
+      "evaNumber": "8000012",
+      "ifopt": "de:05382:59901",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Au(Sieg)"
+        }
+      ],
+      "stada": "204"
     },
     {
       "evaNumber": "8000206",
@@ -2025,6 +4600,171 @@
       "stada": "3299"
     },
     {
+      "evaNumber": "8000242",
+      "ifopt": "de:05170:36918",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Wesel"
+        }
+      ],
+      "stada": "6701"
+    },
+    {
+      "evaNumber": "8003360",
+      "ifopt": "de:05315:15201",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln Geldernstr./Parkgürtel"
+        }
+      ],
+      "stada": "3319"
+    },
+    {
+      "evaNumber": "8003371",
+      "ifopt": "de:05315:15501",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln-Longerich"
+        }
+      ],
+      "stada": "3335"
+    },
+    {
+      "evaNumber": "8003362",
+      "ifopt": "de:05315:16201",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln Volkhovener Weg"
+        }
+      ],
+      "stada": "3323"
+    },
+    {
+      "evaNumber": "8003365",
+      "ifopt": "de:05315:16101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln-Chorweiler"
+        }
+      ],
+      "stada": "3326"
+    },
+    {
+      "evaNumber": "8003366",
+      "ifopt": "de:05315:16301",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln-Chorweiler Nord"
+        }
+      ],
+      "stada": "3327"
+    },
+    {
+      "evaNumber": "8079140",
+      "ifopt": "de:05315:16701",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln-Blumenberg"
+        }
+      ],
+      "stada": "7651"
+    },
+    {
+      "evaNumber": "8003373",
+      "ifopt": "de:05315:16601",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Köln-Worringen"
+        }
+      ],
+      "stada": "3339"
+    },
+    {
+      "evaNumber": "8001507",
+      "ifopt": "de:05162:20280",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Dormagen Chempark"
+        }
+      ],
+      "stada": "1275"
+    },
+    {
+      "evaNumber": "8004434",
+      "ifopt": "de:05162:20314",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Nievenheim"
+        }
+      ],
+      "stada": "4554"
+    },
+    {
+      "evaNumber": "8004335",
+      "ifopt": "de:05162:20727",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Neuss Allerheiligen"
+        }
+      ],
+      "stada": "7656"
+    },
+    {
+      "evaNumber": "8004462",
+      "ifopt": "de:05162:20207",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Norf"
+        }
+      ],
+      "stada": "4583"
+    },
+    {
+      "evaNumber": "8004317",
+      "ifopt": "de:05162:20105",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Neuss Süd"
+        }
+      ],
+      "stada": "4442"
+    },
+    {
+      "evaNumber": "8000044",
+      "ifopt": "de:05314:61101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bonn Hbf"
+        }
+      ],
+      "stada": "767"
+    },
+    {
+      "evaNumber": "8001082",
+      "ifopt": "de:05314:66101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bonn-Bad Godesberg"
+        }
+      ],
+      "stada": "768"
+    },
+    {
       "evaNumber": "8000310",
       "ifopt": "de:07131:080107",
       "localizedNames": [
@@ -2034,6 +4774,111 @@
         }
       ],
       "stada": "5214"
+    },
+    {
+      "evaNumber": "8000252",
+      "ifopt": "de:05770:4213",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Minden(Westf)"
+        }
+      ],
+      "stada": "4120"
+    },
+    {
+      "evaNumber": "8005575",
+      "ifopt": "de:05362:87401",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Sindorf"
+        }
+      ],
+      "stada": "5864"
+    },
+    {
+      "evaNumber": "8000316",
+      "ifopt": "de:05566:60846",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Rheine"
+        }
+      ],
+      "stada": "5251"
+    },
+    {
+      "evaNumber": "8000212",
+      "ifopt": "de:05114:21590",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Krefeld-Oppum"
+        }
+      ],
+      "stada": "3405"
+    },
+    {
+      "evaNumber": "8003158",
+      "ifopt": "de:05366:77101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Kall"
+        }
+      ],
+      "stada": "3088"
+    },
+    {
+      "evaNumber": "8098160",
+      "ifopt": "de:11000:900003200",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Berlin Hbf"
+        }
+      ],
+      "stada": "1071"
+    },
+    {
+      "evaNumber": "8011113",
+      "ifopt": "de:11000:900058101",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Berlin Südkreuz"
+        }
+      ],
+      "stada": "4859"
+    },
+    {
+      "evaNumber": "8800004",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bruxelles Midi"
+        }
+      ]
+    },
+    {
+      "evaNumber": "8800012",
+      "ifopt": "be:62000:7500",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Liège-Guillemins"
+        }
+      ]
+    },
+    {
+      "evaNumber": "8800002",
+      "localizedNames": [
+        {
+          "language": "deu",
+          "name": "Bruxelles-Nord"
+        }
+      ]
     }
   ]
 }

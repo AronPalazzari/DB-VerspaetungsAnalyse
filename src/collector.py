@@ -43,5 +43,9 @@ Path("test_departures.json").write_text(
     encoding="utf-8",
 )
 
+print(data.keys())
+print(len(data["departures"]))
+print(data["departures"][1])
+
 
 
