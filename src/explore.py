@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+from datetime import datetime
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_DIR / "data" / "raw"
@@ -9,11 +10,19 @@ files = sorted(RAW_DIR.glob("departures_*.json"))
 latest = files[-1]
 print(f"Lese: {latest}")
 
+#Json -> Python-Dict
 data = json.loads(latest.read_text(encoding="utf-8"))
 
 for dep in data["departures"]:
     transport = dep["transport"]
     name = transport.get("journeyDescription")
-    geplant = dep["timeSchedule"]
-    aktuell = dep["time"]
-    print(name, geplant, aktuell)
+    ausgefallen = dep.get("cancelled", False) # wandelt none in false um
+
+    geplant = datetime.fromisoformat(dep["timeSchedule"])
+    aktuell = datetime.fromisoformat(dep["time"])
+
+    differenz = aktuell - geplant
+    #Minuten berechnen
+    verspaetung = int(differenz.total_seconds() // 60)
+
+    print(name, geplant.strftime("%H:%M"), verspaetung, ausgefallen)
