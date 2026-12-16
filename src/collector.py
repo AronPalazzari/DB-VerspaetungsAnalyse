@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 import requests
 from pathlib import Path
 import json
+from datetime import datetime
 
 load_dotenv()
 
@@ -12,9 +13,6 @@ def get_required_env(var_name: str) -> str:
         raise RuntimeError(f"{var_name} fehlt in der .env oder ist leer")
 
     return value
-
-client_id = get_required_env("DB_CLIENT_ID")
-client_secret = get_required_env("DB_CLIENT_SECRET")
 
 
 url = "https://apis.deutschebahn.com/db-api-marketplace/apis/open-boards/v1/departures"
@@ -38,14 +36,18 @@ if not response.ok:
     raise SystemExit(1)
 
 data = response.json()
-Path("test_departures.json").write_text(
+out_dir = Path("data/raw")
+out_dir.mkdir(parents=True, exist_ok=True)
+
+ts = datetime.now().strftime("%Y%m%d_%H%M%S")
+out_file = out_dir / f"departures_8000207_{ts}.json"
+
+out_file.write_text(
     json.dumps(data, indent=2, ensure_ascii=False),
     encoding="utf-8",
 )
+print(f"Gespeichert: {out_file}")
 
-print(data.keys())
-print(len(data["departures"]))
-print(data["departures"][1])
 
 
 
