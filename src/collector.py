@@ -36,7 +36,7 @@ if not response.ok:
     raise SystemExit(1)
 
 data = response.json()
-out_dir = Path("data/raw")
+out_dir = Path("../data/raw")
 out_dir.mkdir(parents=True, exist_ok=True)
 
 ts = datetime.now().strftime("%Y%m%d_%H%M%S")
